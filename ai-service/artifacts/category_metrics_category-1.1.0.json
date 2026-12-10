@@ -1,0 +1,329 @@
+{
+  "model_version": "category-1.1.0",
+  "test": {
+    "samples": 144,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "log_loss": 0.16243699092319128,
+    "classification_report": {
+      "Food": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Income": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Shopping": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Subscriptions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Transfer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "Transport": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 144.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 144.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        24,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        24,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        24,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        24
+      ]
+    ],
+    "confidence": {
+      "confidence_threshold": 0.55,
+      "mean_confidence": 0.8544767404393525,
+      "median_confidence": 0.8781991450418389,
+      "mean_correct_confidence": 0.8544767404393525,
+      "mean_incorrect_confidence": null,
+      "coverage": 1.0,
+      "review_rate": 0.0,
+      "accepted_accuracy": 1.0,
+      "accepted_samples": 144,
+      "review_samples": 0
+    }
+  },
+  "challenge": {
+    "samples": 24,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "log_loss": 0.23481829403994295,
+    "classification_report": {
+      "Food": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Income": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Shopping": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Subscriptions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Transfer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Transport": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "confidence": {
+      "confidence_threshold": 0.55,
+      "mean_confidence": 0.8084770289191564,
+      "median_confidence": 0.8545600459494371,
+      "mean_correct_confidence": 0.8084770289191564,
+      "mean_incorrect_confidence": null,
+      "coverage": 0.875,
+      "review_rate": 0.125,
+      "accepted_accuracy": 1.0,
+      "accepted_samples": 21,
+      "review_samples": 3
+    }
+  },
+  "sanity_examples": [
+    {
+      "merchant": "Local Supermarket",
+      "description": "Weekly groceries and vegetables",
+      "category": "Food",
+      "confidence": 0.9702971495295442,
+      "review_required": false,
+      "top_predictions": [
+        {
+          "category": "Food",
+          "probability": 0.9702971495295442
+        },
+        {
+          "category": "Transport",
+          "probability": 0.009059784711699482
+        },
+        {
+          "category": "Shopping",
+          "probability": 0.007062756570679859
+        }
+      ]
+    },
+    {
+      "merchant": "Unknown Merchant",
+      "description": "Payment",
+      "category": "Income",
+      "confidence": 0.4992930499886448,
+      "review_required": true,
+      "top_predictions": [
+        {
+          "category": "Income",
+          "probability": 0.4992930499886448
+        },
+        {
+          "category": "Transport",
+          "probability": 0.1796410791187921
+        },
+        {
+          "category": "Shopping",
+          "probability": 0.10597827416069776
+        }
+      ]
+    },
+    {
+      "merchant": "City Cab",
+      "description": "Taxi journey to the train station",
+      "category": "Transport",
+      "confidence": 0.8782424425212103,
+      "review_required": false,
+      "top_predictions": [
+        {
+          "category": "Transport",
+          "probability": 0.8782424425212103
+        },
+        {
+          "category": "Food",
+          "probability": 0.029661772740968526
+        },
+        {
+          "category": "Subscriptions",
+          "probability": 0.028397291941345194
+        }
+      ]
+    },
+    {
+      "merchant": "Movie Stream Plus",
+      "description": "Monthly streaming membership",
+      "category": "Subscriptions",
+      "confidence": 0.9074583966132618,
+      "review_required": false,
+      "top_predictions": [
+        {
+          "category": "Subscriptions",
+          "probability": 0.9074583966132618
+        },
+        {
+          "category": "Income",
+          "probability": 0.025904649566583872
+        },
+        {
+          "category": "Shopping",
+          "probability": 0.01938497472434564
+        }
+      ]
+    }
+  ]
+}

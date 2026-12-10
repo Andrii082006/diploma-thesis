@@ -1,0 +1,577 @@
+merchant,description,text,category,merchant_group
+Fresh Basket,Weekly grocery purchase,Fresh Basket | Weekly grocery purchase,Food,Fresh Basket
+Fresh Basket,Card payment. Groceries and vegetables Paid by card.,Fresh Basket | Card payment. Groceries and vegetables Paid by card.,Food,Fresh Basket
+Fresh Basket,Transaction record. Food and household items Completed successfully.,Fresh Basket | Transaction record. Food and household items Completed successfully.,Food,Fresh Basket
+Fresh Basket,Banking activity. Fresh fruit and vegetables Account transaction.,Fresh Basket | Banking activity. Fresh fruit and vegetables Account transaction.,Food,Fresh Basket
+Fresh Basket,Supermarket card payment,Fresh Basket | Supermarket card payment,Food,Fresh Basket
+Fresh Basket,Card payment. Groceries and drinks Paid by card.,Fresh Basket | Card payment. Groceries and drinks Paid by card.,Food,Fresh Basket
+Fresh Basket,Transaction record. Food store purchase Completed successfully.,Fresh Basket | Transaction record. Food store purchase Completed successfully.,Food,Fresh Basket
+Fresh Basket,Banking activity. Bread milk and vegetables Account transaction.,Fresh Basket | Banking activity. Bread milk and vegetables Account transaction.,Food,Fresh Basket
+Green Market,Card payment. Fresh fruit and vegetables Completed successfully.,Green Market | Card payment. Fresh fruit and vegetables Completed successfully.,Food,Green Market
+Green Market,Transaction record. Supermarket card payment Account transaction.,Green Market | Transaction record. Supermarket card payment Account transaction.,Food,Green Market
+Green Market,Banking activity. Groceries and drinks,Green Market | Banking activity. Groceries and drinks,Food,Green Market
+Green Market,Food store purchase Paid by card.,Green Market | Food store purchase Paid by card.,Food,Green Market
+Green Market,Card payment. Bread milk and vegetables Completed successfully.,Green Market | Card payment. Bread milk and vegetables Completed successfully.,Food,Green Market
+Green Market,Transaction record. Weekly food shopping Account transaction.,Green Market | Transaction record. Weekly food shopping Account transaction.,Food,Green Market
+Green Market,Banking activity. Fresh produce purchase,Green Market | Banking activity. Fresh produce purchase,Food,Green Market
+Green Market,Grocery shopping for home Paid by card.,Green Market | Grocery shopping for home Paid by card.,Food,Green Market
+Urban Grocery,Transaction record. Food store purchase,Urban Grocery | Transaction record. Food store purchase,Food,Urban Grocery
+Urban Grocery,Banking activity. Bread milk and vegetables Paid by card.,Urban Grocery | Banking activity. Bread milk and vegetables Paid by card.,Food,Urban Grocery
+Urban Grocery,Weekly food shopping Completed successfully.,Urban Grocery | Weekly food shopping Completed successfully.,Food,Urban Grocery
+Urban Grocery,Card payment. Fresh produce purchase Account transaction.,Urban Grocery | Card payment. Fresh produce purchase Account transaction.,Food,Urban Grocery
+Urban Grocery,Transaction record. Grocery shopping for home,Urban Grocery | Transaction record. Grocery shopping for home,Food,Urban Grocery
+Urban Grocery,Banking activity. Food market payment Paid by card.,Urban Grocery | Banking activity. Food market payment Paid by card.,Food,Urban Grocery
+Urban Grocery,Weekly grocery purchase Completed successfully.,Urban Grocery | Weekly grocery purchase Completed successfully.,Food,Urban Grocery
+Urban Grocery,Card payment. Groceries and vegetables Account transaction.,Urban Grocery | Card payment. Groceries and vegetables Account transaction.,Food,Urban Grocery
+Daily Foods,Banking activity. Fresh produce purchase Completed successfully.,Daily Foods | Banking activity. Fresh produce purchase Completed successfully.,Food,Daily Foods
+Daily Foods,Grocery shopping for home Account transaction.,Daily Foods | Grocery shopping for home Account transaction.,Food,Daily Foods
+Daily Foods,Card payment. Food market payment,Daily Foods | Card payment. Food market payment,Food,Daily Foods
+Daily Foods,Transaction record. Weekly grocery purchase Paid by card.,Daily Foods | Transaction record. Weekly grocery purchase Paid by card.,Food,Daily Foods
+Daily Foods,Banking activity. Groceries and vegetables Completed successfully.,Daily Foods | Banking activity. Groceries and vegetables Completed successfully.,Food,Daily Foods
+Daily Foods,Food and household items Account transaction.,Daily Foods | Food and household items Account transaction.,Food,Daily Foods
+Daily Foods,Card payment. Fresh fruit and vegetables,Daily Foods | Card payment. Fresh fruit and vegetables,Food,Daily Foods
+Daily Foods,Transaction record. Supermarket card payment Paid by card.,Daily Foods | Transaction record. Supermarket card payment Paid by card.,Food,Daily Foods
+Corner Deli,Weekly grocery purchase,Corner Deli | Weekly grocery purchase,Food,Corner Deli
+Corner Deli,Card payment. Groceries and vegetables Paid by card.,Corner Deli | Card payment. Groceries and vegetables Paid by card.,Food,Corner Deli
+Corner Deli,Transaction record. Food and household items Completed successfully.,Corner Deli | Transaction record. Food and household items Completed successfully.,Food,Corner Deli
+Corner Deli,Banking activity. Fresh fruit and vegetables Account transaction.,Corner Deli | Banking activity. Fresh fruit and vegetables Account transaction.,Food,Corner Deli
+Corner Deli,Supermarket card payment,Corner Deli | Supermarket card payment,Food,Corner Deli
+Corner Deli,Card payment. Groceries and drinks Paid by card.,Corner Deli | Card payment. Groceries and drinks Paid by card.,Food,Corner Deli
+Corner Deli,Transaction record. Food store purchase Completed successfully.,Corner Deli | Transaction record. Food store purchase Completed successfully.,Food,Corner Deli
+Corner Deli,Banking activity. Bread milk and vegetables Account transaction.,Corner Deli | Banking activity. Bread milk and vegetables Account transaction.,Food,Corner Deli
+Family Market,Card payment. Fresh fruit and vegetables Completed successfully.,Family Market | Card payment. Fresh fruit and vegetables Completed successfully.,Food,Family Market
+Family Market,Transaction record. Supermarket card payment Account transaction.,Family Market | Transaction record. Supermarket card payment Account transaction.,Food,Family Market
+Family Market,Banking activity. Groceries and drinks,Family Market | Banking activity. Groceries and drinks,Food,Family Market
+Family Market,Food store purchase Paid by card.,Family Market | Food store purchase Paid by card.,Food,Family Market
+Family Market,Card payment. Bread milk and vegetables Completed successfully.,Family Market | Card payment. Bread milk and vegetables Completed successfully.,Food,Family Market
+Family Market,Transaction record. Weekly food shopping Account transaction.,Family Market | Transaction record. Weekly food shopping Account transaction.,Food,Family Market
+Family Market,Banking activity. Fresh produce purchase,Family Market | Banking activity. Fresh produce purchase,Food,Family Market
+Family Market,Grocery shopping for home Paid by card.,Family Market | Grocery shopping for home Paid by card.,Food,Family Market
+Organic Pantry,Transaction record. Food store purchase,Organic Pantry | Transaction record. Food store purchase,Food,Organic Pantry
+Organic Pantry,Banking activity. Bread milk and vegetables Paid by card.,Organic Pantry | Banking activity. Bread milk and vegetables Paid by card.,Food,Organic Pantry
+Organic Pantry,Weekly food shopping Completed successfully.,Organic Pantry | Weekly food shopping Completed successfully.,Food,Organic Pantry
+Organic Pantry,Card payment. Fresh produce purchase Account transaction.,Organic Pantry | Card payment. Fresh produce purchase Account transaction.,Food,Organic Pantry
+Organic Pantry,Transaction record. Grocery shopping for home,Organic Pantry | Transaction record. Grocery shopping for home,Food,Organic Pantry
+Organic Pantry,Banking activity. Food market payment Paid by card.,Organic Pantry | Banking activity. Food market payment Paid by card.,Food,Organic Pantry
+Organic Pantry,Weekly grocery purchase Completed successfully.,Organic Pantry | Weekly grocery purchase Completed successfully.,Food,Organic Pantry
+Organic Pantry,Card payment. Groceries and vegetables Account transaction.,Organic Pantry | Card payment. Groceries and vegetables Account transaction.,Food,Organic Pantry
+City Bakery,Banking activity. Fresh produce purchase Completed successfully.,City Bakery | Banking activity. Fresh produce purchase Completed successfully.,Food,City Bakery
+City Bakery,Grocery shopping for home Account transaction.,City Bakery | Grocery shopping for home Account transaction.,Food,City Bakery
+City Bakery,Card payment. Food market payment,City Bakery | Card payment. Food market payment,Food,City Bakery
+City Bakery,Transaction record. Weekly grocery purchase Paid by card.,City Bakery | Transaction record. Weekly grocery purchase Paid by card.,Food,City Bakery
+City Bakery,Banking activity. Groceries and vegetables Completed successfully.,City Bakery | Banking activity. Groceries and vegetables Completed successfully.,Food,City Bakery
+City Bakery,Food and household items Account transaction.,City Bakery | Food and household items Account transaction.,Food,City Bakery
+City Bakery,Card payment. Fresh fruit and vegetables,City Bakery | Card payment. Fresh fruit and vegetables,Food,City Bakery
+City Bakery,Transaction record. Supermarket card payment Paid by card.,City Bakery | Transaction record. Supermarket card payment Paid by card.,Food,City Bakery
+Central Supermarket,Weekly grocery purchase,Central Supermarket | Weekly grocery purchase,Food,Central Supermarket
+Central Supermarket,Card payment. Groceries and vegetables Paid by card.,Central Supermarket | Card payment. Groceries and vegetables Paid by card.,Food,Central Supermarket
+Central Supermarket,Transaction record. Food and household items Completed successfully.,Central Supermarket | Transaction record. Food and household items Completed successfully.,Food,Central Supermarket
+Central Supermarket,Banking activity. Fresh fruit and vegetables Account transaction.,Central Supermarket | Banking activity. Fresh fruit and vegetables Account transaction.,Food,Central Supermarket
+Central Supermarket,Supermarket card payment,Central Supermarket | Supermarket card payment,Food,Central Supermarket
+Central Supermarket,Card payment. Groceries and drinks Paid by card.,Central Supermarket | Card payment. Groceries and drinks Paid by card.,Food,Central Supermarket
+Central Supermarket,Transaction record. Food store purchase Completed successfully.,Central Supermarket | Transaction record. Food store purchase Completed successfully.,Food,Central Supermarket
+Central Supermarket,Banking activity. Bread milk and vegetables Account transaction.,Central Supermarket | Banking activity. Bread milk and vegetables Account transaction.,Food,Central Supermarket
+Fresh Foods Store,Card payment. Fresh fruit and vegetables Completed successfully.,Fresh Foods Store | Card payment. Fresh fruit and vegetables Completed successfully.,Food,Fresh Foods Store
+Fresh Foods Store,Transaction record. Supermarket card payment Account transaction.,Fresh Foods Store | Transaction record. Supermarket card payment Account transaction.,Food,Fresh Foods Store
+Fresh Foods Store,Banking activity. Groceries and drinks,Fresh Foods Store | Banking activity. Groceries and drinks,Food,Fresh Foods Store
+Fresh Foods Store,Food store purchase Paid by card.,Fresh Foods Store | Food store purchase Paid by card.,Food,Fresh Foods Store
+Fresh Foods Store,Card payment. Bread milk and vegetables Completed successfully.,Fresh Foods Store | Card payment. Bread milk and vegetables Completed successfully.,Food,Fresh Foods Store
+Fresh Foods Store,Transaction record. Weekly food shopping Account transaction.,Fresh Foods Store | Transaction record. Weekly food shopping Account transaction.,Food,Fresh Foods Store
+Fresh Foods Store,Banking activity. Fresh produce purchase,Fresh Foods Store | Banking activity. Fresh produce purchase,Food,Fresh Foods Store
+Fresh Foods Store,Grocery shopping for home Paid by card.,Fresh Foods Store | Grocery shopping for home Paid by card.,Food,Fresh Foods Store
+Neighborhood Market,Transaction record. Food store purchase,Neighborhood Market | Transaction record. Food store purchase,Food,Neighborhood Market
+Neighborhood Market,Banking activity. Bread milk and vegetables Paid by card.,Neighborhood Market | Banking activity. Bread milk and vegetables Paid by card.,Food,Neighborhood Market
+Neighborhood Market,Weekly food shopping Completed successfully.,Neighborhood Market | Weekly food shopping Completed successfully.,Food,Neighborhood Market
+Neighborhood Market,Card payment. Fresh produce purchase Account transaction.,Neighborhood Market | Card payment. Fresh produce purchase Account transaction.,Food,Neighborhood Market
+Neighborhood Market,Transaction record. Grocery shopping for home,Neighborhood Market | Transaction record. Grocery shopping for home,Food,Neighborhood Market
+Neighborhood Market,Banking activity. Food market payment Paid by card.,Neighborhood Market | Banking activity. Food market payment Paid by card.,Food,Neighborhood Market
+Neighborhood Market,Weekly grocery purchase Completed successfully.,Neighborhood Market | Weekly grocery purchase Completed successfully.,Food,Neighborhood Market
+Neighborhood Market,Card payment. Groceries and vegetables Account transaction.,Neighborhood Market | Card payment. Groceries and vegetables Account transaction.,Food,Neighborhood Market
+Healthy Basket,Banking activity. Fresh produce purchase Completed successfully.,Healthy Basket | Banking activity. Fresh produce purchase Completed successfully.,Food,Healthy Basket
+Healthy Basket,Grocery shopping for home Account transaction.,Healthy Basket | Grocery shopping for home Account transaction.,Food,Healthy Basket
+Healthy Basket,Card payment. Food market payment,Healthy Basket | Card payment. Food market payment,Food,Healthy Basket
+Healthy Basket,Transaction record. Weekly grocery purchase Paid by card.,Healthy Basket | Transaction record. Weekly grocery purchase Paid by card.,Food,Healthy Basket
+Healthy Basket,Banking activity. Groceries and vegetables Completed successfully.,Healthy Basket | Banking activity. Groceries and vegetables Completed successfully.,Food,Healthy Basket
+Healthy Basket,Food and household items Account transaction.,Healthy Basket | Food and household items Account transaction.,Food,Healthy Basket
+Healthy Basket,Card payment. Fresh fruit and vegetables,Healthy Basket | Card payment. Fresh fruit and vegetables,Food,Healthy Basket
+Healthy Basket,Transaction record. Supermarket card payment Paid by card.,Healthy Basket | Transaction record. Supermarket card payment Paid by card.,Food,Healthy Basket
+City Transport,Public transport ticket,City Transport | Public transport ticket,Transport,City Transport
+City Transport,Card payment. Bus ticket purchase Paid by card.,City Transport | Card payment. Bus ticket purchase Paid by card.,Transport,City Transport
+City Transport,Transaction record. Local transit payment Completed successfully.,City Transport | Transaction record. Local transit payment Completed successfully.,Transport,City Transport
+City Transport,Banking activity. Metro journey ticket Account transaction.,City Transport | Banking activity. Metro journey ticket Account transaction.,Transport,City Transport
+City Transport,Train ticket purchase,City Transport | Train ticket purchase,Transport,City Transport
+City Transport,Card payment. Vehicle fuel purchase Paid by card.,City Transport | Card payment. Vehicle fuel purchase Paid by card.,Transport,City Transport
+City Transport,Transaction record. Taxi journey payment Completed successfully.,City Transport | Transaction record. Taxi journey payment Completed successfully.,Transport,City Transport
+City Transport,Banking activity. Ride sharing trip Account transaction.,City Transport | Banking activity. Ride sharing trip Account transaction.,Transport,City Transport
+Metro Ticket,Card payment. Metro journey ticket Completed successfully.,Metro Ticket | Card payment. Metro journey ticket Completed successfully.,Transport,Metro Ticket
+Metro Ticket,Transaction record. Train ticket purchase Account transaction.,Metro Ticket | Transaction record. Train ticket purchase Account transaction.,Transport,Metro Ticket
+Metro Ticket,Banking activity. Vehicle fuel purchase,Metro Ticket | Banking activity. Vehicle fuel purchase,Transport,Metro Ticket
+Metro Ticket,Taxi journey payment Paid by card.,Metro Ticket | Taxi journey payment Paid by card.,Transport,Metro Ticket
+Metro Ticket,Card payment. Ride sharing trip Completed successfully.,Metro Ticket | Card payment. Ride sharing trip Completed successfully.,Transport,Metro Ticket
+Metro Ticket,Transaction record. Regional bus ticket Account transaction.,Metro Ticket | Transaction record. Regional bus ticket Account transaction.,Transport,Metro Ticket
+Metro Ticket,Banking activity. Parking fee,Metro Ticket | Banking activity. Parking fee,Transport,Metro Ticket
+Metro Ticket,Transport fare Paid by card.,Metro Ticket | Transport fare Paid by card.,Transport,Metro Ticket
+Rail Europe,Transaction record. Taxi journey payment,Rail Europe | Transaction record. Taxi journey payment,Transport,Rail Europe
+Rail Europe,Banking activity. Ride sharing trip Paid by card.,Rail Europe | Banking activity. Ride sharing trip Paid by card.,Transport,Rail Europe
+Rail Europe,Regional bus ticket Completed successfully.,Rail Europe | Regional bus ticket Completed successfully.,Transport,Rail Europe
+Rail Europe,Card payment. Parking fee Account transaction.,Rail Europe | Card payment. Parking fee Account transaction.,Transport,Rail Europe
+Rail Europe,Transaction record. Transport fare,Rail Europe | Transaction record. Transport fare,Transport,Rail Europe
+Rail Europe,Banking activity. Travel ticket payment Paid by card.,Rail Europe | Banking activity. Travel ticket payment Paid by card.,Transport,Rail Europe
+Rail Europe,Public transport ticket Completed successfully.,Rail Europe | Public transport ticket Completed successfully.,Transport,Rail Europe
+Rail Europe,Card payment. Bus ticket purchase Account transaction.,Rail Europe | Card payment. Bus ticket purchase Account transaction.,Transport,Rail Europe
+Fuel Station,Banking activity. Parking fee Completed successfully.,Fuel Station | Banking activity. Parking fee Completed successfully.,Transport,Fuel Station
+Fuel Station,Transport fare Account transaction.,Fuel Station | Transport fare Account transaction.,Transport,Fuel Station
+Fuel Station,Card payment. Travel ticket payment,Fuel Station | Card payment. Travel ticket payment,Transport,Fuel Station
+Fuel Station,Transaction record. Public transport ticket Paid by card.,Fuel Station | Transaction record. Public transport ticket Paid by card.,Transport,Fuel Station
+Fuel Station,Banking activity. Bus ticket purchase Completed successfully.,Fuel Station | Banking activity. Bus ticket purchase Completed successfully.,Transport,Fuel Station
+Fuel Station,Local transit payment Account transaction.,Fuel Station | Local transit payment Account transaction.,Transport,Fuel Station
+Fuel Station,Card payment. Metro journey ticket,Fuel Station | Card payment. Metro journey ticket,Transport,Fuel Station
+Fuel Station,Transaction record. Train ticket purchase Paid by card.,Fuel Station | Transaction record. Train ticket purchase Paid by card.,Transport,Fuel Station
+Taxi Ride,Public transport ticket,Taxi Ride | Public transport ticket,Transport,Taxi Ride
+Taxi Ride,Card payment. Bus ticket purchase Paid by card.,Taxi Ride | Card payment. Bus ticket purchase Paid by card.,Transport,Taxi Ride
+Taxi Ride,Transaction record. Local transit payment Completed successfully.,Taxi Ride | Transaction record. Local transit payment Completed successfully.,Transport,Taxi Ride
+Taxi Ride,Banking activity. Metro journey ticket Account transaction.,Taxi Ride | Banking activity. Metro journey ticket Account transaction.,Transport,Taxi Ride
+Taxi Ride,Train ticket purchase,Taxi Ride | Train ticket purchase,Transport,Taxi Ride
+Taxi Ride,Card payment. Vehicle fuel purchase Paid by card.,Taxi Ride | Card payment. Vehicle fuel purchase Paid by card.,Transport,Taxi Ride
+Taxi Ride,Transaction record. Taxi journey payment Completed successfully.,Taxi Ride | Transaction record. Taxi journey payment Completed successfully.,Transport,Taxi Ride
+Taxi Ride,Banking activity. Ride sharing trip Account transaction.,Taxi Ride | Banking activity. Ride sharing trip Account transaction.,Transport,Taxi Ride
+Ride App,Card payment. Metro journey ticket Completed successfully.,Ride App | Card payment. Metro journey ticket Completed successfully.,Transport,Ride App
+Ride App,Transaction record. Train ticket purchase Account transaction.,Ride App | Transaction record. Train ticket purchase Account transaction.,Transport,Ride App
+Ride App,Banking activity. Vehicle fuel purchase,Ride App | Banking activity. Vehicle fuel purchase,Transport,Ride App
+Ride App,Taxi journey payment Paid by card.,Ride App | Taxi journey payment Paid by card.,Transport,Ride App
+Ride App,Card payment. Ride sharing trip Completed successfully.,Ride App | Card payment. Ride sharing trip Completed successfully.,Transport,Ride App
+Ride App,Transaction record. Regional bus ticket Account transaction.,Ride App | Transaction record. Regional bus ticket Account transaction.,Transport,Ride App
+Ride App,Banking activity. Parking fee,Ride App | Banking activity. Parking fee,Transport,Ride App
+Ride App,Transport fare Paid by card.,Ride App | Transport fare Paid by card.,Transport,Ride App
+Bus Service,Transaction record. Taxi journey payment,Bus Service | Transaction record. Taxi journey payment,Transport,Bus Service
+Bus Service,Banking activity. Ride sharing trip Paid by card.,Bus Service | Banking activity. Ride sharing trip Paid by card.,Transport,Bus Service
+Bus Service,Regional bus ticket Completed successfully.,Bus Service | Regional bus ticket Completed successfully.,Transport,Bus Service
+Bus Service,Card payment. Parking fee Account transaction.,Bus Service | Card payment. Parking fee Account transaction.,Transport,Bus Service
+Bus Service,Transaction record. Transport fare,Bus Service | Transaction record. Transport fare,Transport,Bus Service
+Bus Service,Banking activity. Travel ticket payment Paid by card.,Bus Service | Banking activity. Travel ticket payment Paid by card.,Transport,Bus Service
+Bus Service,Public transport ticket Completed successfully.,Bus Service | Public transport ticket Completed successfully.,Transport,Bus Service
+Bus Service,Card payment. Bus ticket purchase Account transaction.,Bus Service | Card payment. Bus ticket purchase Account transaction.,Transport,Bus Service
+Parking Center,Banking activity. Parking fee Completed successfully.,Parking Center | Banking activity. Parking fee Completed successfully.,Transport,Parking Center
+Parking Center,Transport fare Account transaction.,Parking Center | Transport fare Account transaction.,Transport,Parking Center
+Parking Center,Card payment. Travel ticket payment,Parking Center | Card payment. Travel ticket payment,Transport,Parking Center
+Parking Center,Transaction record. Public transport ticket Paid by card.,Parking Center | Transaction record. Public transport ticket Paid by card.,Transport,Parking Center
+Parking Center,Banking activity. Bus ticket purchase Completed successfully.,Parking Center | Banking activity. Bus ticket purchase Completed successfully.,Transport,Parking Center
+Parking Center,Local transit payment Account transaction.,Parking Center | Local transit payment Account transaction.,Transport,Parking Center
+Parking Center,Card payment. Metro journey ticket,Parking Center | Card payment. Metro journey ticket,Transport,Parking Center
+Parking Center,Transaction record. Train ticket purchase Paid by card.,Parking Center | Transaction record. Train ticket purchase Paid by card.,Transport,Parking Center
+Urban Mobility,Public transport ticket,Urban Mobility | Public transport ticket,Transport,Urban Mobility
+Urban Mobility,Card payment. Bus ticket purchase Paid by card.,Urban Mobility | Card payment. Bus ticket purchase Paid by card.,Transport,Urban Mobility
+Urban Mobility,Transaction record. Local transit payment Completed successfully.,Urban Mobility | Transaction record. Local transit payment Completed successfully.,Transport,Urban Mobility
+Urban Mobility,Banking activity. Metro journey ticket Account transaction.,Urban Mobility | Banking activity. Metro journey ticket Account transaction.,Transport,Urban Mobility
+Urban Mobility,Train ticket purchase,Urban Mobility | Train ticket purchase,Transport,Urban Mobility
+Urban Mobility,Card payment. Vehicle fuel purchase Paid by card.,Urban Mobility | Card payment. Vehicle fuel purchase Paid by card.,Transport,Urban Mobility
+Urban Mobility,Transaction record. Taxi journey payment Completed successfully.,Urban Mobility | Transaction record. Taxi journey payment Completed successfully.,Transport,Urban Mobility
+Urban Mobility,Banking activity. Ride sharing trip Account transaction.,Urban Mobility | Banking activity. Ride sharing trip Account transaction.,Transport,Urban Mobility
+Regional Railway,Card payment. Metro journey ticket Completed successfully.,Regional Railway | Card payment. Metro journey ticket Completed successfully.,Transport,Regional Railway
+Regional Railway,Transaction record. Train ticket purchase Account transaction.,Regional Railway | Transaction record. Train ticket purchase Account transaction.,Transport,Regional Railway
+Regional Railway,Banking activity. Vehicle fuel purchase,Regional Railway | Banking activity. Vehicle fuel purchase,Transport,Regional Railway
+Regional Railway,Taxi journey payment Paid by card.,Regional Railway | Taxi journey payment Paid by card.,Transport,Regional Railway
+Regional Railway,Card payment. Ride sharing trip Completed successfully.,Regional Railway | Card payment. Ride sharing trip Completed successfully.,Transport,Regional Railway
+Regional Railway,Transaction record. Regional bus ticket Account transaction.,Regional Railway | Transaction record. Regional bus ticket Account transaction.,Transport,Regional Railway
+Regional Railway,Banking activity. Parking fee,Regional Railway | Banking activity. Parking fee,Transport,Regional Railway
+Regional Railway,Transport fare Paid by card.,Regional Railway | Transport fare Paid by card.,Transport,Regional Railway
+Petrol Point,Transaction record. Taxi journey payment,Petrol Point | Transaction record. Taxi journey payment,Transport,Petrol Point
+Petrol Point,Banking activity. Ride sharing trip Paid by card.,Petrol Point | Banking activity. Ride sharing trip Paid by card.,Transport,Petrol Point
+Petrol Point,Regional bus ticket Completed successfully.,Petrol Point | Regional bus ticket Completed successfully.,Transport,Petrol Point
+Petrol Point,Card payment. Parking fee Account transaction.,Petrol Point | Card payment. Parking fee Account transaction.,Transport,Petrol Point
+Petrol Point,Transaction record. Transport fare,Petrol Point | Transaction record. Transport fare,Transport,Petrol Point
+Petrol Point,Banking activity. Travel ticket payment Paid by card.,Petrol Point | Banking activity. Travel ticket payment Paid by card.,Transport,Petrol Point
+Petrol Point,Public transport ticket Completed successfully.,Petrol Point | Public transport ticket Completed successfully.,Transport,Petrol Point
+Petrol Point,Card payment. Bus ticket purchase Account transaction.,Petrol Point | Card payment. Bus ticket purchase Account transaction.,Transport,Petrol Point
+City Parking,Banking activity. Parking fee Completed successfully.,City Parking | Banking activity. Parking fee Completed successfully.,Transport,City Parking
+City Parking,Transport fare Account transaction.,City Parking | Transport fare Account transaction.,Transport,City Parking
+City Parking,Card payment. Travel ticket payment,City Parking | Card payment. Travel ticket payment,Transport,City Parking
+City Parking,Transaction record. Public transport ticket Paid by card.,City Parking | Transaction record. Public transport ticket Paid by card.,Transport,City Parking
+City Parking,Banking activity. Bus ticket purchase Completed successfully.,City Parking | Banking activity. Bus ticket purchase Completed successfully.,Transport,City Parking
+City Parking,Local transit payment Account transaction.,City Parking | Local transit payment Account transaction.,Transport,City Parking
+City Parking,Card payment. Metro journey ticket,City Parking | Card payment. Metro journey ticket,Transport,City Parking
+City Parking,Transaction record. Train ticket purchase Paid by card.,City Parking | Transaction record. Train ticket purchase Paid by card.,Transport,City Parking
+Online Electronics,Online electronics purchase,Online Electronics | Online electronics purchase,Shopping,Online Electronics
+Online Electronics,Card payment. Computer accessories order Paid by card.,Online Electronics | Card payment. Computer accessories order Paid by card.,Shopping,Online Electronics
+Online Electronics,Transaction record. Electronic device purchase Completed successfully.,Online Electronics | Transaction record. Electronic device purchase Completed successfully.,Shopping,Online Electronics
+Online Electronics,Banking activity. Clothing purchase Account transaction.,Online Electronics | Banking activity. Clothing purchase Account transaction.,Shopping,Online Electronics
+Online Electronics,Fashion order,Online Electronics | Fashion order,Shopping,Online Electronics
+Online Electronics,Card payment. Household products purchase Paid by card.,Online Electronics | Card payment. Household products purchase Paid by card.,Shopping,Online Electronics
+Online Electronics,Transaction record. Books purchase Completed successfully.,Online Electronics | Transaction record. Books purchase Completed successfully.,Shopping,Online Electronics
+Online Electronics,Banking activity. Sports equipment Account transaction.,Online Electronics | Banking activity. Sports equipment Account transaction.,Shopping,Online Electronics
+Tech Store,Card payment. Clothing purchase Completed successfully.,Tech Store | Card payment. Clothing purchase Completed successfully.,Shopping,Tech Store
+Tech Store,Transaction record. Fashion order Account transaction.,Tech Store | Transaction record. Fashion order Account transaction.,Shopping,Tech Store
+Tech Store,Banking activity. Household products purchase,Tech Store | Banking activity. Household products purchase,Shopping,Tech Store
+Tech Store,Books purchase Paid by card.,Tech Store | Books purchase Paid by card.,Shopping,Tech Store
+Tech Store,Card payment. Sports equipment Completed successfully.,Tech Store | Card payment. Sports equipment Completed successfully.,Shopping,Tech Store
+Tech Store,Transaction record. General online shopping Account transaction.,Tech Store | Transaction record. General online shopping Account transaction.,Shopping,Tech Store
+Tech Store,Banking activity. Furniture purchase,Tech Store | Banking activity. Furniture purchase,Shopping,Tech Store
+Tech Store,Consumer goods order Paid by card.,Tech Store | Consumer goods order Paid by card.,Shopping,Tech Store
+Fashion Shop,Transaction record. Books purchase,Fashion Shop | Transaction record. Books purchase,Shopping,Fashion Shop
+Fashion Shop,Banking activity. Sports equipment Paid by card.,Fashion Shop | Banking activity. Sports equipment Paid by card.,Shopping,Fashion Shop
+Fashion Shop,General online shopping Completed successfully.,Fashion Shop | General online shopping Completed successfully.,Shopping,Fashion Shop
+Fashion Shop,Card payment. Furniture purchase Account transaction.,Fashion Shop | Card payment. Furniture purchase Account transaction.,Shopping,Fashion Shop
+Fashion Shop,Transaction record. Consumer goods order,Fashion Shop | Transaction record. Consumer goods order,Shopping,Fashion Shop
+Fashion Shop,Banking activity. Retail purchase Paid by card.,Fashion Shop | Banking activity. Retail purchase Paid by card.,Shopping,Fashion Shop
+Fashion Shop,Online electronics purchase Completed successfully.,Fashion Shop | Online electronics purchase Completed successfully.,Shopping,Fashion Shop
+Fashion Shop,Card payment. Computer accessories order Account transaction.,Fashion Shop | Card payment. Computer accessories order Account transaction.,Shopping,Fashion Shop
+Home Store,Banking activity. Furniture purchase Completed successfully.,Home Store | Banking activity. Furniture purchase Completed successfully.,Shopping,Home Store
+Home Store,Consumer goods order Account transaction.,Home Store | Consumer goods order Account transaction.,Shopping,Home Store
+Home Store,Card payment. Retail purchase,Home Store | Card payment. Retail purchase,Shopping,Home Store
+Home Store,Transaction record. Online electronics purchase Paid by card.,Home Store | Transaction record. Online electronics purchase Paid by card.,Shopping,Home Store
+Home Store,Banking activity. Computer accessories order Completed successfully.,Home Store | Banking activity. Computer accessories order Completed successfully.,Shopping,Home Store
+Home Store,Electronic device purchase Account transaction.,Home Store | Electronic device purchase Account transaction.,Shopping,Home Store
+Home Store,Card payment. Clothing purchase,Home Store | Card payment. Clothing purchase,Shopping,Home Store
+Home Store,Transaction record. Fashion order Paid by card.,Home Store | Transaction record. Fashion order Paid by card.,Shopping,Home Store
+Book Shop,Online electronics purchase,Book Shop | Online electronics purchase,Shopping,Book Shop
+Book Shop,Card payment. Computer accessories order Paid by card.,Book Shop | Card payment. Computer accessories order Paid by card.,Shopping,Book Shop
+Book Shop,Transaction record. Electronic device purchase Completed successfully.,Book Shop | Transaction record. Electronic device purchase Completed successfully.,Shopping,Book Shop
+Book Shop,Banking activity. Clothing purchase Account transaction.,Book Shop | Banking activity. Clothing purchase Account transaction.,Shopping,Book Shop
+Book Shop,Fashion order,Book Shop | Fashion order,Shopping,Book Shop
+Book Shop,Card payment. Household products purchase Paid by card.,Book Shop | Card payment. Household products purchase Paid by card.,Shopping,Book Shop
+Book Shop,Transaction record. Books purchase Completed successfully.,Book Shop | Transaction record. Books purchase Completed successfully.,Shopping,Book Shop
+Book Shop,Banking activity. Sports equipment Account transaction.,Book Shop | Banking activity. Sports equipment Account transaction.,Shopping,Book Shop
+Sport Store,Card payment. Clothing purchase Completed successfully.,Sport Store | Card payment. Clothing purchase Completed successfully.,Shopping,Sport Store
+Sport Store,Transaction record. Fashion order Account transaction.,Sport Store | Transaction record. Fashion order Account transaction.,Shopping,Sport Store
+Sport Store,Banking activity. Household products purchase,Sport Store | Banking activity. Household products purchase,Shopping,Sport Store
+Sport Store,Books purchase Paid by card.,Sport Store | Books purchase Paid by card.,Shopping,Sport Store
+Sport Store,Card payment. Sports equipment Completed successfully.,Sport Store | Card payment. Sports equipment Completed successfully.,Shopping,Sport Store
+Sport Store,Transaction record. General online shopping Account transaction.,Sport Store | Transaction record. General online shopping Account transaction.,Shopping,Sport Store
+Sport Store,Banking activity. Furniture purchase,Sport Store | Banking activity. Furniture purchase,Shopping,Sport Store
+Sport Store,Consumer goods order Paid by card.,Sport Store | Consumer goods order Paid by card.,Shopping,Sport Store
+Marketplace Order,Transaction record. Books purchase,Marketplace Order | Transaction record. Books purchase,Shopping,Marketplace Order
+Marketplace Order,Banking activity. Sports equipment Paid by card.,Marketplace Order | Banking activity. Sports equipment Paid by card.,Shopping,Marketplace Order
+Marketplace Order,General online shopping Completed successfully.,Marketplace Order | General online shopping Completed successfully.,Shopping,Marketplace Order
+Marketplace Order,Card payment. Furniture purchase Account transaction.,Marketplace Order | Card payment. Furniture purchase Account transaction.,Shopping,Marketplace Order
+Marketplace Order,Transaction record. Consumer goods order,Marketplace Order | Transaction record. Consumer goods order,Shopping,Marketplace Order
+Marketplace Order,Banking activity. Retail purchase Paid by card.,Marketplace Order | Banking activity. Retail purchase Paid by card.,Shopping,Marketplace Order
+Marketplace Order,Online electronics purchase Completed successfully.,Marketplace Order | Online electronics purchase Completed successfully.,Shopping,Marketplace Order
+Marketplace Order,Card payment. Computer accessories order Account transaction.,Marketplace Order | Card payment. Computer accessories order Account transaction.,Shopping,Marketplace Order
+Furniture Center,Banking activity. Furniture purchase Completed successfully.,Furniture Center | Banking activity. Furniture purchase Completed successfully.,Shopping,Furniture Center
+Furniture Center,Consumer goods order Account transaction.,Furniture Center | Consumer goods order Account transaction.,Shopping,Furniture Center
+Furniture Center,Card payment. Retail purchase,Furniture Center | Card payment. Retail purchase,Shopping,Furniture Center
+Furniture Center,Transaction record. Online electronics purchase Paid by card.,Furniture Center | Transaction record. Online electronics purchase Paid by card.,Shopping,Furniture Center
+Furniture Center,Banking activity. Computer accessories order Completed successfully.,Furniture Center | Banking activity. Computer accessories order Completed successfully.,Shopping,Furniture Center
+Furniture Center,Electronic device purchase Account transaction.,Furniture Center | Electronic device purchase Account transaction.,Shopping,Furniture Center
+Furniture Center,Card payment. Clothing purchase,Furniture Center | Card payment. Clothing purchase,Shopping,Furniture Center
+Furniture Center,Transaction record. Fashion order Paid by card.,Furniture Center | Transaction record. Fashion order Paid by card.,Shopping,Furniture Center
+Electronics Hub,Online electronics purchase,Electronics Hub | Online electronics purchase,Shopping,Electronics Hub
+Electronics Hub,Card payment. Computer accessories order Paid by card.,Electronics Hub | Card payment. Computer accessories order Paid by card.,Shopping,Electronics Hub
+Electronics Hub,Transaction record. Electronic device purchase Completed successfully.,Electronics Hub | Transaction record. Electronic device purchase Completed successfully.,Shopping,Electronics Hub
+Electronics Hub,Banking activity. Clothing purchase Account transaction.,Electronics Hub | Banking activity. Clothing purchase Account transaction.,Shopping,Electronics Hub
+Electronics Hub,Fashion order,Electronics Hub | Fashion order,Shopping,Electronics Hub
+Electronics Hub,Card payment. Household products purchase Paid by card.,Electronics Hub | Card payment. Household products purchase Paid by card.,Shopping,Electronics Hub
+Electronics Hub,Transaction record. Books purchase Completed successfully.,Electronics Hub | Transaction record. Books purchase Completed successfully.,Shopping,Electronics Hub
+Electronics Hub,Banking activity. Sports equipment Account transaction.,Electronics Hub | Banking activity. Sports equipment Account transaction.,Shopping,Electronics Hub
+Clothing Outlet,Card payment. Clothing purchase Completed successfully.,Clothing Outlet | Card payment. Clothing purchase Completed successfully.,Shopping,Clothing Outlet
+Clothing Outlet,Transaction record. Fashion order Account transaction.,Clothing Outlet | Transaction record. Fashion order Account transaction.,Shopping,Clothing Outlet
+Clothing Outlet,Banking activity. Household products purchase,Clothing Outlet | Banking activity. Household products purchase,Shopping,Clothing Outlet
+Clothing Outlet,Books purchase Paid by card.,Clothing Outlet | Books purchase Paid by card.,Shopping,Clothing Outlet
+Clothing Outlet,Card payment. Sports equipment Completed successfully.,Clothing Outlet | Card payment. Sports equipment Completed successfully.,Shopping,Clothing Outlet
+Clothing Outlet,Transaction record. General online shopping Account transaction.,Clothing Outlet | Transaction record. General online shopping Account transaction.,Shopping,Clothing Outlet
+Clothing Outlet,Banking activity. Furniture purchase,Clothing Outlet | Banking activity. Furniture purchase,Shopping,Clothing Outlet
+Clothing Outlet,Consumer goods order Paid by card.,Clothing Outlet | Consumer goods order Paid by card.,Shopping,Clothing Outlet
+Home Supplies,Transaction record. Books purchase,Home Supplies | Transaction record. Books purchase,Shopping,Home Supplies
+Home Supplies,Banking activity. Sports equipment Paid by card.,Home Supplies | Banking activity. Sports equipment Paid by card.,Shopping,Home Supplies
+Home Supplies,General online shopping Completed successfully.,Home Supplies | General online shopping Completed successfully.,Shopping,Home Supplies
+Home Supplies,Card payment. Furniture purchase Account transaction.,Home Supplies | Card payment. Furniture purchase Account transaction.,Shopping,Home Supplies
+Home Supplies,Transaction record. Consumer goods order,Home Supplies | Transaction record. Consumer goods order,Shopping,Home Supplies
+Home Supplies,Banking activity. Retail purchase Paid by card.,Home Supplies | Banking activity. Retail purchase Paid by card.,Shopping,Home Supplies
+Home Supplies,Online electronics purchase Completed successfully.,Home Supplies | Online electronics purchase Completed successfully.,Shopping,Home Supplies
+Home Supplies,Card payment. Computer accessories order Account transaction.,Home Supplies | Card payment. Computer accessories order Account transaction.,Shopping,Home Supplies
+Digital Marketplace,Banking activity. Furniture purchase Completed successfully.,Digital Marketplace | Banking activity. Furniture purchase Completed successfully.,Shopping,Digital Marketplace
+Digital Marketplace,Consumer goods order Account transaction.,Digital Marketplace | Consumer goods order Account transaction.,Shopping,Digital Marketplace
+Digital Marketplace,Card payment. Retail purchase,Digital Marketplace | Card payment. Retail purchase,Shopping,Digital Marketplace
+Digital Marketplace,Transaction record. Online electronics purchase Paid by card.,Digital Marketplace | Transaction record. Online electronics purchase Paid by card.,Shopping,Digital Marketplace
+Digital Marketplace,Banking activity. Computer accessories order Completed successfully.,Digital Marketplace | Banking activity. Computer accessories order Completed successfully.,Shopping,Digital Marketplace
+Digital Marketplace,Electronic device purchase Account transaction.,Digital Marketplace | Electronic device purchase Account transaction.,Shopping,Digital Marketplace
+Digital Marketplace,Card payment. Clothing purchase,Digital Marketplace | Card payment. Clothing purchase,Shopping,Digital Marketplace
+Digital Marketplace,Transaction record. Fashion order Paid by card.,Digital Marketplace | Transaction record. Fashion order Paid by card.,Shopping,Digital Marketplace
+Streaming Service,Monthly video subscription,Streaming Service | Monthly video subscription,Subscriptions,Streaming Service
+Streaming Service,Card payment. Streaming membership renewal Paid by card.,Streaming Service | Card payment. Streaming membership renewal Paid by card.,Subscriptions,Streaming Service
+Streaming Service,Transaction record. Monthly music subscription Completed successfully.,Streaming Service | Transaction record. Monthly music subscription Completed successfully.,Subscriptions,Streaming Service
+Streaming Service,Banking activity. Cloud storage subscription Account transaction.,Streaming Service | Banking activity. Cloud storage subscription Account transaction.,Subscriptions,Streaming Service
+Streaming Service,Monthly software license,Streaming Service | Monthly software license,Subscriptions,Streaming Service
+Streaming Service,Card payment. Digital newspaper subscription Paid by card.,Streaming Service | Card payment. Digital newspaper subscription Paid by card.,Subscriptions,Streaming Service
+Streaming Service,Transaction record. Fitness app subscription Completed successfully.,Streaming Service | Transaction record. Fitness app subscription Completed successfully.,Subscriptions,Streaming Service
+Streaming Service,Banking activity. Premium video membership Account transaction.,Streaming Service | Banking activity. Premium video membership Account transaction.,Subscriptions,Streaming Service
+Music Premium,Card payment. Cloud storage subscription Completed successfully.,Music Premium | Card payment. Cloud storage subscription Completed successfully.,Subscriptions,Music Premium
+Music Premium,Transaction record. Monthly software license Account transaction.,Music Premium | Transaction record. Monthly software license Account transaction.,Subscriptions,Music Premium
+Music Premium,Banking activity. Digital newspaper subscription,Music Premium | Banking activity. Digital newspaper subscription,Subscriptions,Music Premium
+Music Premium,Fitness app subscription Paid by card.,Music Premium | Fitness app subscription Paid by card.,Subscriptions,Music Premium
+Music Premium,Card payment. Premium video membership Completed successfully.,Music Premium | Card payment. Premium video membership Completed successfully.,Subscriptions,Music Premium
+Music Premium,Transaction record. Monthly gaming subscription Account transaction.,Music Premium | Transaction record. Monthly gaming subscription Account transaction.,Subscriptions,Music Premium
+Music Premium,Banking activity. Recurring online service,Music Premium | Banking activity. Recurring online service,Subscriptions,Music Premium
+Music Premium,Monthly digital plan Paid by card.,Music Premium | Monthly digital plan Paid by card.,Subscriptions,Music Premium
+Cloud Storage,Transaction record. Fitness app subscription,Cloud Storage | Transaction record. Fitness app subscription,Subscriptions,Cloud Storage
+Cloud Storage,Banking activity. Premium video membership Paid by card.,Cloud Storage | Banking activity. Premium video membership Paid by card.,Subscriptions,Cloud Storage
+Cloud Storage,Monthly gaming subscription Completed successfully.,Cloud Storage | Monthly gaming subscription Completed successfully.,Subscriptions,Cloud Storage
+Cloud Storage,Card payment. Recurring online service Account transaction.,Cloud Storage | Card payment. Recurring online service Account transaction.,Subscriptions,Cloud Storage
+Cloud Storage,Transaction record. Monthly digital plan,Cloud Storage | Transaction record. Monthly digital plan,Subscriptions,Cloud Storage
+Cloud Storage,Banking activity. Subscription renewal Paid by card.,Cloud Storage | Banking activity. Subscription renewal Paid by card.,Subscriptions,Cloud Storage
+Cloud Storage,Monthly video subscription Completed successfully.,Cloud Storage | Monthly video subscription Completed successfully.,Subscriptions,Cloud Storage
+Cloud Storage,Card payment. Streaming membership renewal Account transaction.,Cloud Storage | Card payment. Streaming membership renewal Account transaction.,Subscriptions,Cloud Storage
+Software Monthly,Banking activity. Recurring online service Completed successfully.,Software Monthly | Banking activity. Recurring online service Completed successfully.,Subscriptions,Software Monthly
+Software Monthly,Monthly digital plan Account transaction.,Software Monthly | Monthly digital plan Account transaction.,Subscriptions,Software Monthly
+Software Monthly,Card payment. Subscription renewal,Software Monthly | Card payment. Subscription renewal,Subscriptions,Software Monthly
+Software Monthly,Transaction record. Monthly video subscription Paid by card.,Software Monthly | Transaction record. Monthly video subscription Paid by card.,Subscriptions,Software Monthly
+Software Monthly,Banking activity. Streaming membership renewal Completed successfully.,Software Monthly | Banking activity. Streaming membership renewal Completed successfully.,Subscriptions,Software Monthly
+Software Monthly,Monthly music subscription Account transaction.,Software Monthly | Monthly music subscription Account transaction.,Subscriptions,Software Monthly
+Software Monthly,Card payment. Cloud storage subscription,Software Monthly | Card payment. Cloud storage subscription,Subscriptions,Software Monthly
+Software Monthly,Transaction record. Monthly software license Paid by card.,Software Monthly | Transaction record. Monthly software license Paid by card.,Subscriptions,Software Monthly
+News Digital,Monthly video subscription,News Digital | Monthly video subscription,Subscriptions,News Digital
+News Digital,Card payment. Streaming membership renewal Paid by card.,News Digital | Card payment. Streaming membership renewal Paid by card.,Subscriptions,News Digital
+News Digital,Transaction record. Monthly music subscription Completed successfully.,News Digital | Transaction record. Monthly music subscription Completed successfully.,Subscriptions,News Digital
+News Digital,Banking activity. Cloud storage subscription Account transaction.,News Digital | Banking activity. Cloud storage subscription Account transaction.,Subscriptions,News Digital
+News Digital,Monthly software license,News Digital | Monthly software license,Subscriptions,News Digital
+News Digital,Card payment. Digital newspaper subscription Paid by card.,News Digital | Card payment. Digital newspaper subscription Paid by card.,Subscriptions,News Digital
+News Digital,Transaction record. Fitness app subscription Completed successfully.,News Digital | Transaction record. Fitness app subscription Completed successfully.,Subscriptions,News Digital
+News Digital,Banking activity. Premium video membership Account transaction.,News Digital | Banking activity. Premium video membership Account transaction.,Subscriptions,News Digital
+Fitness App,Card payment. Cloud storage subscription Completed successfully.,Fitness App | Card payment. Cloud storage subscription Completed successfully.,Subscriptions,Fitness App
+Fitness App,Transaction record. Monthly software license Account transaction.,Fitness App | Transaction record. Monthly software license Account transaction.,Subscriptions,Fitness App
+Fitness App,Banking activity. Digital newspaper subscription,Fitness App | Banking activity. Digital newspaper subscription,Subscriptions,Fitness App
+Fitness App,Fitness app subscription Paid by card.,Fitness App | Fitness app subscription Paid by card.,Subscriptions,Fitness App
+Fitness App,Card payment. Premium video membership Completed successfully.,Fitness App | Card payment. Premium video membership Completed successfully.,Subscriptions,Fitness App
+Fitness App,Transaction record. Monthly gaming subscription Account transaction.,Fitness App | Transaction record. Monthly gaming subscription Account transaction.,Subscriptions,Fitness App
+Fitness App,Banking activity. Recurring online service,Fitness App | Banking activity. Recurring online service,Subscriptions,Fitness App
+Fitness App,Monthly digital plan Paid by card.,Fitness App | Monthly digital plan Paid by card.,Subscriptions,Fitness App
+Video Premium,Transaction record. Fitness app subscription,Video Premium | Transaction record. Fitness app subscription,Subscriptions,Video Premium
+Video Premium,Banking activity. Premium video membership Paid by card.,Video Premium | Banking activity. Premium video membership Paid by card.,Subscriptions,Video Premium
+Video Premium,Monthly gaming subscription Completed successfully.,Video Premium | Monthly gaming subscription Completed successfully.,Subscriptions,Video Premium
+Video Premium,Card payment. Recurring online service Account transaction.,Video Premium | Card payment. Recurring online service Account transaction.,Subscriptions,Video Premium
+Video Premium,Transaction record. Monthly digital plan,Video Premium | Transaction record. Monthly digital plan,Subscriptions,Video Premium
+Video Premium,Banking activity. Subscription renewal Paid by card.,Video Premium | Banking activity. Subscription renewal Paid by card.,Subscriptions,Video Premium
+Video Premium,Monthly video subscription Completed successfully.,Video Premium | Monthly video subscription Completed successfully.,Subscriptions,Video Premium
+Video Premium,Card payment. Streaming membership renewal Account transaction.,Video Premium | Card payment. Streaming membership renewal Account transaction.,Subscriptions,Video Premium
+Game Pass,Banking activity. Recurring online service Completed successfully.,Game Pass | Banking activity. Recurring online service Completed successfully.,Subscriptions,Game Pass
+Game Pass,Monthly digital plan Account transaction.,Game Pass | Monthly digital plan Account transaction.,Subscriptions,Game Pass
+Game Pass,Card payment. Subscription renewal,Game Pass | Card payment. Subscription renewal,Subscriptions,Game Pass
+Game Pass,Transaction record. Monthly video subscription Paid by card.,Game Pass | Transaction record. Monthly video subscription Paid by card.,Subscriptions,Game Pass
+Game Pass,Banking activity. Streaming membership renewal Completed successfully.,Game Pass | Banking activity. Streaming membership renewal Completed successfully.,Subscriptions,Game Pass
+Game Pass,Monthly music subscription Account transaction.,Game Pass | Monthly music subscription Account transaction.,Subscriptions,Game Pass
+Game Pass,Card payment. Cloud storage subscription,Game Pass | Card payment. Cloud storage subscription,Subscriptions,Game Pass
+Game Pass,Transaction record. Monthly software license Paid by card.,Game Pass | Transaction record. Monthly software license Paid by card.,Subscriptions,Game Pass
+Productivity Pro,Monthly video subscription,Productivity Pro | Monthly video subscription,Subscriptions,Productivity Pro
+Productivity Pro,Card payment. Streaming membership renewal Paid by card.,Productivity Pro | Card payment. Streaming membership renewal Paid by card.,Subscriptions,Productivity Pro
+Productivity Pro,Transaction record. Monthly music subscription Completed successfully.,Productivity Pro | Transaction record. Monthly music subscription Completed successfully.,Subscriptions,Productivity Pro
+Productivity Pro,Banking activity. Cloud storage subscription Account transaction.,Productivity Pro | Banking activity. Cloud storage subscription Account transaction.,Subscriptions,Productivity Pro
+Productivity Pro,Monthly software license,Productivity Pro | Monthly software license,Subscriptions,Productivity Pro
+Productivity Pro,Card payment. Digital newspaper subscription Paid by card.,Productivity Pro | Card payment. Digital newspaper subscription Paid by card.,Subscriptions,Productivity Pro
+Productivity Pro,Transaction record. Fitness app subscription Completed successfully.,Productivity Pro | Transaction record. Fitness app subscription Completed successfully.,Subscriptions,Productivity Pro
+Productivity Pro,Banking activity. Premium video membership Account transaction.,Productivity Pro | Banking activity. Premium video membership Account transaction.,Subscriptions,Productivity Pro
+Media Monthly,Card payment. Cloud storage subscription Completed successfully.,Media Monthly | Card payment. Cloud storage subscription Completed successfully.,Subscriptions,Media Monthly
+Media Monthly,Transaction record. Monthly software license Account transaction.,Media Monthly | Transaction record. Monthly software license Account transaction.,Subscriptions,Media Monthly
+Media Monthly,Banking activity. Digital newspaper subscription,Media Monthly | Banking activity. Digital newspaper subscription,Subscriptions,Media Monthly
+Media Monthly,Fitness app subscription Paid by card.,Media Monthly | Fitness app subscription Paid by card.,Subscriptions,Media Monthly
+Media Monthly,Card payment. Premium video membership Completed successfully.,Media Monthly | Card payment. Premium video membership Completed successfully.,Subscriptions,Media Monthly
+Media Monthly,Transaction record. Monthly gaming subscription Account transaction.,Media Monthly | Transaction record. Monthly gaming subscription Account transaction.,Subscriptions,Media Monthly
+Media Monthly,Banking activity. Recurring online service,Media Monthly | Banking activity. Recurring online service,Subscriptions,Media Monthly
+Media Monthly,Monthly digital plan Paid by card.,Media Monthly | Monthly digital plan Paid by card.,Subscriptions,Media Monthly
+Backup Cloud,Transaction record. Fitness app subscription,Backup Cloud | Transaction record. Fitness app subscription,Subscriptions,Backup Cloud
+Backup Cloud,Banking activity. Premium video membership Paid by card.,Backup Cloud | Banking activity. Premium video membership Paid by card.,Subscriptions,Backup Cloud
+Backup Cloud,Monthly gaming subscription Completed successfully.,Backup Cloud | Monthly gaming subscription Completed successfully.,Subscriptions,Backup Cloud
+Backup Cloud,Card payment. Recurring online service Account transaction.,Backup Cloud | Card payment. Recurring online service Account transaction.,Subscriptions,Backup Cloud
+Backup Cloud,Transaction record. Monthly digital plan,Backup Cloud | Transaction record. Monthly digital plan,Subscriptions,Backup Cloud
+Backup Cloud,Banking activity. Subscription renewal Paid by card.,Backup Cloud | Banking activity. Subscription renewal Paid by card.,Subscriptions,Backup Cloud
+Backup Cloud,Monthly video subscription Completed successfully.,Backup Cloud | Monthly video subscription Completed successfully.,Subscriptions,Backup Cloud
+Backup Cloud,Card payment. Streaming membership renewal Account transaction.,Backup Cloud | Card payment. Streaming membership renewal Account transaction.,Subscriptions,Backup Cloud
+Learning Platform,Banking activity. Recurring online service Completed successfully.,Learning Platform | Banking activity. Recurring online service Completed successfully.,Subscriptions,Learning Platform
+Learning Platform,Monthly digital plan Account transaction.,Learning Platform | Monthly digital plan Account transaction.,Subscriptions,Learning Platform
+Learning Platform,Card payment. Subscription renewal,Learning Platform | Card payment. Subscription renewal,Subscriptions,Learning Platform
+Learning Platform,Transaction record. Monthly video subscription Paid by card.,Learning Platform | Transaction record. Monthly video subscription Paid by card.,Subscriptions,Learning Platform
+Learning Platform,Banking activity. Streaming membership renewal Completed successfully.,Learning Platform | Banking activity. Streaming membership renewal Completed successfully.,Subscriptions,Learning Platform
+Learning Platform,Monthly music subscription Account transaction.,Learning Platform | Monthly music subscription Account transaction.,Subscriptions,Learning Platform
+Learning Platform,Card payment. Cloud storage subscription,Learning Platform | Card payment. Cloud storage subscription,Subscriptions,Learning Platform
+Learning Platform,Transaction record. Monthly software license Paid by card.,Learning Platform | Transaction record. Monthly software license Paid by card.,Subscriptions,Learning Platform
+Northwind Payroll,Monthly salary payment,Northwind Payroll | Monthly salary payment,Income,Northwind Payroll
+Northwind Payroll,Card payment. Employer salary transfer Paid by card.,Northwind Payroll | Card payment. Employer salary transfer Paid by card.,Income,Northwind Payroll
+Northwind Payroll,Transaction record. Payroll income Completed successfully.,Northwind Payroll | Transaction record. Payroll income Completed successfully.,Income,Northwind Payroll
+Northwind Payroll,Banking activity. Salary transfer Account transaction.,Northwind Payroll | Banking activity. Salary transfer Account transaction.,Income,Northwind Payroll
+Northwind Payroll,Scholarship payment,Northwind Payroll | Scholarship payment,Income,Northwind Payroll
+Northwind Payroll,Card payment. Freelance project payment Paid by card.,Northwind Payroll | Card payment. Freelance project payment Paid by card.,Income,Northwind Payroll
+Northwind Payroll,Transaction record. Client invoice payment Completed successfully.,Northwind Payroll | Transaction record. Client invoice payment Completed successfully.,Income,Northwind Payroll
+Northwind Payroll,Banking activity. Employee bonus payment Account transaction.,Northwind Payroll | Banking activity. Employee bonus payment Account transaction.,Income,Northwind Payroll
+Contoso Payroll,Card payment. Salary transfer Completed successfully.,Contoso Payroll | Card payment. Salary transfer Completed successfully.,Income,Contoso Payroll
+Contoso Payroll,Transaction record. Scholarship payment Account transaction.,Contoso Payroll | Transaction record. Scholarship payment Account transaction.,Income,Contoso Payroll
+Contoso Payroll,Banking activity. Freelance project payment,Contoso Payroll | Banking activity. Freelance project payment,Income,Contoso Payroll
+Contoso Payroll,Client invoice payment Paid by card.,Contoso Payroll | Client invoice payment Paid by card.,Income,Contoso Payroll
+Contoso Payroll,Card payment. Employee bonus payment Completed successfully.,Contoso Payroll | Card payment. Employee bonus payment Completed successfully.,Income,Contoso Payroll
+Contoso Payroll,Transaction record. Part time salary Account transaction.,Contoso Payroll | Transaction record. Part time salary Account transaction.,Income,Contoso Payroll
+Contoso Payroll,Banking activity. Professional service income,Contoso Payroll | Banking activity. Professional service income,Income,Contoso Payroll
+Contoso Payroll,Grant payment received Paid by card.,Contoso Payroll | Grant payment received Paid by card.,Income,Contoso Payroll
+University Scholarship,Transaction record. Client invoice payment,University Scholarship | Transaction record. Client invoice payment,Income,University Scholarship
+University Scholarship,Banking activity. Employee bonus payment Paid by card.,University Scholarship | Banking activity. Employee bonus payment Paid by card.,Income,University Scholarship
+University Scholarship,Part time salary Completed successfully.,University Scholarship | Part time salary Completed successfully.,Income,University Scholarship
+University Scholarship,Card payment. Professional service income Account transaction.,University Scholarship | Card payment. Professional service income Account transaction.,Income,University Scholarship
+University Scholarship,Transaction record. Grant payment received,University Scholarship | Transaction record. Grant payment received,Income,University Scholarship
+University Scholarship,Banking activity. Tax refund payment Paid by card.,University Scholarship | Banking activity. Tax refund payment Paid by card.,Income,University Scholarship
+University Scholarship,Monthly salary payment Completed successfully.,University Scholarship | Monthly salary payment Completed successfully.,Income,University Scholarship
+University Scholarship,Card payment. Employer salary transfer Account transaction.,University Scholarship | Card payment. Employer salary transfer Account transaction.,Income,University Scholarship
+Freelance Client,Banking activity. Professional service income Completed successfully.,Freelance Client | Banking activity. Professional service income Completed successfully.,Income,Freelance Client
+Freelance Client,Grant payment received Account transaction.,Freelance Client | Grant payment received Account transaction.,Income,Freelance Client
+Freelance Client,Card payment. Tax refund payment,Freelance Client | Card payment. Tax refund payment,Income,Freelance Client
+Freelance Client,Transaction record. Monthly salary payment Paid by card.,Freelance Client | Transaction record. Monthly salary payment Paid by card.,Income,Freelance Client
+Freelance Client,Banking activity. Employer salary transfer Completed successfully.,Freelance Client | Banking activity. Employer salary transfer Completed successfully.,Income,Freelance Client
+Freelance Client,Payroll income Account transaction.,Freelance Client | Payroll income Account transaction.,Income,Freelance Client
+Freelance Client,Card payment. Salary transfer,Freelance Client | Card payment. Salary transfer,Income,Freelance Client
+Freelance Client,Transaction record. Scholarship payment Paid by card.,Freelance Client | Transaction record. Scholarship payment Paid by card.,Income,Freelance Client
+Annual Bonus,Monthly salary payment,Annual Bonus | Monthly salary payment,Income,Annual Bonus
+Annual Bonus,Card payment. Employer salary transfer Paid by card.,Annual Bonus | Card payment. Employer salary transfer Paid by card.,Income,Annual Bonus
+Annual Bonus,Transaction record. Payroll income Completed successfully.,Annual Bonus | Transaction record. Payroll income Completed successfully.,Income,Annual Bonus
+Annual Bonus,Banking activity. Salary transfer Account transaction.,Annual Bonus | Banking activity. Salary transfer Account transaction.,Income,Annual Bonus
+Annual Bonus,Scholarship payment,Annual Bonus | Scholarship payment,Income,Annual Bonus
+Annual Bonus,Card payment. Freelance project payment Paid by card.,Annual Bonus | Card payment. Freelance project payment Paid by card.,Income,Annual Bonus
+Annual Bonus,Transaction record. Client invoice payment Completed successfully.,Annual Bonus | Transaction record. Client invoice payment Completed successfully.,Income,Annual Bonus
+Annual Bonus,Banking activity. Employee bonus payment Account transaction.,Annual Bonus | Banking activity. Employee bonus payment Account transaction.,Income,Annual Bonus
+Part Time Employer,Card payment. Salary transfer Completed successfully.,Part Time Employer | Card payment. Salary transfer Completed successfully.,Income,Part Time Employer
+Part Time Employer,Transaction record. Scholarship payment Account transaction.,Part Time Employer | Transaction record. Scholarship payment Account transaction.,Income,Part Time Employer
+Part Time Employer,Banking activity. Freelance project payment,Part Time Employer | Banking activity. Freelance project payment,Income,Part Time Employer
+Part Time Employer,Client invoice payment Paid by card.,Part Time Employer | Client invoice payment Paid by card.,Income,Part Time Employer
+Part Time Employer,Card payment. Employee bonus payment Completed successfully.,Part Time Employer | Card payment. Employee bonus payment Completed successfully.,Income,Part Time Employer
+Part Time Employer,Transaction record. Part time salary Account transaction.,Part Time Employer | Transaction record. Part time salary Account transaction.,Income,Part Time Employer
+Part Time Employer,Banking activity. Professional service income,Part Time Employer | Banking activity. Professional service income,Income,Part Time Employer
+Part Time Employer,Grant payment received Paid by card.,Part Time Employer | Grant payment received Paid by card.,Income,Part Time Employer
+Project Payment,Transaction record. Client invoice payment,Project Payment | Transaction record. Client invoice payment,Income,Project Payment
+Project Payment,Banking activity. Employee bonus payment Paid by card.,Project Payment | Banking activity. Employee bonus payment Paid by card.,Income,Project Payment
+Project Payment,Part time salary Completed successfully.,Project Payment | Part time salary Completed successfully.,Income,Project Payment
+Project Payment,Card payment. Professional service income Account transaction.,Project Payment | Card payment. Professional service income Account transaction.,Income,Project Payment
+Project Payment,Transaction record. Grant payment received,Project Payment | Transaction record. Grant payment received,Income,Project Payment
+Project Payment,Banking activity. Tax refund payment Paid by card.,Project Payment | Banking activity. Tax refund payment Paid by card.,Income,Project Payment
+Project Payment,Monthly salary payment Completed successfully.,Project Payment | Monthly salary payment Completed successfully.,Income,Project Payment
+Project Payment,Card payment. Employer salary transfer Account transaction.,Project Payment | Card payment. Employer salary transfer Account transaction.,Income,Project Payment
+Tax Refund,Banking activity. Professional service income Completed successfully.,Tax Refund | Banking activity. Professional service income Completed successfully.,Income,Tax Refund
+Tax Refund,Grant payment received Account transaction.,Tax Refund | Grant payment received Account transaction.,Income,Tax Refund
+Tax Refund,Card payment. Tax refund payment,Tax Refund | Card payment. Tax refund payment,Income,Tax Refund
+Tax Refund,Transaction record. Monthly salary payment Paid by card.,Tax Refund | Transaction record. Monthly salary payment Paid by card.,Income,Tax Refund
+Tax Refund,Banking activity. Employer salary transfer Completed successfully.,Tax Refund | Banking activity. Employer salary transfer Completed successfully.,Income,Tax Refund
+Tax Refund,Payroll income Account transaction.,Tax Refund | Payroll income Account transaction.,Income,Tax Refund
+Tax Refund,Card payment. Salary transfer,Tax Refund | Card payment. Salary transfer,Income,Tax Refund
+Tax Refund,Transaction record. Scholarship payment Paid by card.,Tax Refund | Transaction record. Scholarship payment Paid by card.,Income,Tax Refund
+Company Payroll,Monthly salary payment,Company Payroll | Monthly salary payment,Income,Company Payroll
+Company Payroll,Card payment. Employer salary transfer Paid by card.,Company Payroll | Card payment. Employer salary transfer Paid by card.,Income,Company Payroll
+Company Payroll,Transaction record. Payroll income Completed successfully.,Company Payroll | Transaction record. Payroll income Completed successfully.,Income,Company Payroll
+Company Payroll,Banking activity. Salary transfer Account transaction.,Company Payroll | Banking activity. Salary transfer Account transaction.,Income,Company Payroll
+Company Payroll,Scholarship payment,Company Payroll | Scholarship payment,Income,Company Payroll
+Company Payroll,Card payment. Freelance project payment Paid by card.,Company Payroll | Card payment. Freelance project payment Paid by card.,Income,Company Payroll
+Company Payroll,Transaction record. Client invoice payment Completed successfully.,Company Payroll | Transaction record. Client invoice payment Completed successfully.,Income,Company Payroll
+Company Payroll,Banking activity. Employee bonus payment Account transaction.,Company Payroll | Banking activity. Employee bonus payment Account transaction.,Income,Company Payroll
+Consulting Client,Card payment. Salary transfer Completed successfully.,Consulting Client | Card payment. Salary transfer Completed successfully.,Income,Consulting Client
+Consulting Client,Transaction record. Scholarship payment Account transaction.,Consulting Client | Transaction record. Scholarship payment Account transaction.,Income,Consulting Client
+Consulting Client,Banking activity. Freelance project payment,Consulting Client | Banking activity. Freelance project payment,Income,Consulting Client
+Consulting Client,Client invoice payment Paid by card.,Consulting Client | Client invoice payment Paid by card.,Income,Consulting Client
+Consulting Client,Card payment. Employee bonus payment Completed successfully.,Consulting Client | Card payment. Employee bonus payment Completed successfully.,Income,Consulting Client
+Consulting Client,Transaction record. Part time salary Account transaction.,Consulting Client | Transaction record. Part time salary Account transaction.,Income,Consulting Client
+Consulting Client,Banking activity. Professional service income,Consulting Client | Banking activity. Professional service income,Income,Consulting Client
+Consulting Client,Grant payment received Paid by card.,Consulting Client | Grant payment received Paid by card.,Income,Consulting Client
+Academic Grant,Transaction record. Client invoice payment,Academic Grant | Transaction record. Client invoice payment,Income,Academic Grant
+Academic Grant,Banking activity. Employee bonus payment Paid by card.,Academic Grant | Banking activity. Employee bonus payment Paid by card.,Income,Academic Grant
+Academic Grant,Part time salary Completed successfully.,Academic Grant | Part time salary Completed successfully.,Income,Academic Grant
+Academic Grant,Card payment. Professional service income Account transaction.,Academic Grant | Card payment. Professional service income Account transaction.,Income,Academic Grant
+Academic Grant,Transaction record. Grant payment received,Academic Grant | Transaction record. Grant payment received,Income,Academic Grant
+Academic Grant,Banking activity. Tax refund payment Paid by card.,Academic Grant | Banking activity. Tax refund payment Paid by card.,Income,Academic Grant
+Academic Grant,Monthly salary payment Completed successfully.,Academic Grant | Monthly salary payment Completed successfully.,Income,Academic Grant
+Academic Grant,Card payment. Employer salary transfer Account transaction.,Academic Grant | Card payment. Employer salary transfer Account transaction.,Income,Academic Grant
+Contract Employer,Banking activity. Professional service income Completed successfully.,Contract Employer | Banking activity. Professional service income Completed successfully.,Income,Contract Employer
+Contract Employer,Grant payment received Account transaction.,Contract Employer | Grant payment received Account transaction.,Income,Contract Employer
+Contract Employer,Card payment. Tax refund payment,Contract Employer | Card payment. Tax refund payment,Income,Contract Employer
+Contract Employer,Transaction record. Monthly salary payment Paid by card.,Contract Employer | Transaction record. Monthly salary payment Paid by card.,Income,Contract Employer
+Contract Employer,Banking activity. Employer salary transfer Completed successfully.,Contract Employer | Banking activity. Employer salary transfer Completed successfully.,Income,Contract Employer
+Contract Employer,Payroll income Account transaction.,Contract Employer | Payroll income Account transaction.,Income,Contract Employer
+Contract Employer,Card payment. Salary transfer,Contract Employer | Card payment. Salary transfer,Income,Contract Employer
+Contract Employer,Transaction record. Scholarship payment Paid by card.,Contract Employer | Transaction record. Scholarship payment Paid by card.,Income,Contract Employer
+Savings Transfer,Transfer to savings account,Savings Transfer | Transfer to savings account,Transfer,Savings Transfer
+Savings Transfer,Card payment. Transfer from main account Paid by card.,Savings Transfer | Card payment. Transfer from main account Paid by card.,Transfer,Savings Transfer
+Savings Transfer,Transaction record. Internal savings transfer Completed successfully.,Savings Transfer | Transaction record. Internal savings transfer Completed successfully.,Transfer,Savings Transfer
+Savings Transfer,Banking activity. Transfer between own accounts Account transaction.,Savings Transfer | Banking activity. Transfer between own accounts Account transaction.,Transfer,Savings Transfer
+Savings Transfer,Internal account transfer,Savings Transfer | Internal account transfer,Transfer,Savings Transfer
+Savings Transfer,Card payment. Move funds between accounts Paid by card.,Savings Transfer | Card payment. Move funds between accounts Paid by card.,Transfer,Savings Transfer
+Savings Transfer,Transaction record. Bank account transfer Completed successfully.,Savings Transfer | Transaction record. Bank account transfer Completed successfully.,Transfer,Savings Transfer
+Savings Transfer,Banking activity. Funds transfer Account transaction.,Savings Transfer | Banking activity. Funds transfer Account transaction.,Transfer,Savings Transfer
+Internal Transfer,Card payment. Transfer between own accounts Completed successfully.,Internal Transfer | Card payment. Transfer between own accounts Completed successfully.,Transfer,Internal Transfer
+Internal Transfer,Transaction record. Internal account transfer Account transaction.,Internal Transfer | Transaction record. Internal account transfer Account transaction.,Transfer,Internal Transfer
+Internal Transfer,Banking activity. Move funds between accounts,Internal Transfer | Banking activity. Move funds between accounts,Transfer,Internal Transfer
+Internal Transfer,Bank account transfer Paid by card.,Internal Transfer | Bank account transfer Paid by card.,Transfer,Internal Transfer
+Internal Transfer,Card payment. Funds transfer Completed successfully.,Internal Transfer | Card payment. Funds transfer Completed successfully.,Transfer,Internal Transfer
+Internal Transfer,Transaction record. Move money to own account Account transaction.,Internal Transfer | Transaction record. Move money to own account Account transaction.,Transfer,Internal Transfer
+Internal Transfer,Banking activity. Savings account transfer,Internal Transfer | Banking activity. Savings account transfer,Transfer,Internal Transfer
+Internal Transfer,Account to account transfer Paid by card.,Internal Transfer | Account to account transfer Paid by card.,Transfer,Internal Transfer
+Account Transfer,Transaction record. Bank account transfer,Account Transfer | Transaction record. Bank account transfer,Transfer,Account Transfer
+Account Transfer,Banking activity. Funds transfer Paid by card.,Account Transfer | Banking activity. Funds transfer Paid by card.,Transfer,Account Transfer
+Account Transfer,Move money to own account Completed successfully.,Account Transfer | Move money to own account Completed successfully.,Transfer,Account Transfer
+Account Transfer,Card payment. Savings account transfer Account transaction.,Account Transfer | Card payment. Savings account transfer Account transaction.,Transfer,Account Transfer
+Account Transfer,Transaction record. Account to account transfer,Account Transfer | Transaction record. Account to account transfer,Transfer,Account Transfer
+Account Transfer,Banking activity. Internal funds movement Paid by card.,Account Transfer | Banking activity. Internal funds movement Paid by card.,Transfer,Account Transfer
+Account Transfer,Transfer to savings account Completed successfully.,Account Transfer | Transfer to savings account Completed successfully.,Transfer,Account Transfer
+Account Transfer,Card payment. Transfer from main account Account transaction.,Account Transfer | Card payment. Transfer from main account Account transaction.,Transfer,Account Transfer
+Personal Transfer,Banking activity. Savings account transfer Completed successfully.,Personal Transfer | Banking activity. Savings account transfer Completed successfully.,Transfer,Personal Transfer
+Personal Transfer,Account to account transfer Account transaction.,Personal Transfer | Account to account transfer Account transaction.,Transfer,Personal Transfer
+Personal Transfer,Card payment. Internal funds movement,Personal Transfer | Card payment. Internal funds movement,Transfer,Personal Transfer
+Personal Transfer,Transaction record. Transfer to savings account Paid by card.,Personal Transfer | Transaction record. Transfer to savings account Paid by card.,Transfer,Personal Transfer
+Personal Transfer,Banking activity. Transfer from main account Completed successfully.,Personal Transfer | Banking activity. Transfer from main account Completed successfully.,Transfer,Personal Transfer
+Personal Transfer,Internal savings transfer Account transaction.,Personal Transfer | Internal savings transfer Account transaction.,Transfer,Personal Transfer
+Personal Transfer,Card payment. Transfer between own accounts,Personal Transfer | Card payment. Transfer between own accounts,Transfer,Personal Transfer
+Personal Transfer,Transaction record. Internal account transfer Paid by card.,Personal Transfer | Transaction record. Internal account transfer Paid by card.,Transfer,Personal Transfer
+Family Transfer,Transfer to savings account,Family Transfer | Transfer to savings account,Transfer,Family Transfer
+Family Transfer,Card payment. Transfer from main account Paid by card.,Family Transfer | Card payment. Transfer from main account Paid by card.,Transfer,Family Transfer
+Family Transfer,Transaction record. Internal savings transfer Completed successfully.,Family Transfer | Transaction record. Internal savings transfer Completed successfully.,Transfer,Family Transfer
+Family Transfer,Banking activity. Transfer between own accounts Account transaction.,Family Transfer | Banking activity. Transfer between own accounts Account transaction.,Transfer,Family Transfer
+Family Transfer,Internal account transfer,Family Transfer | Internal account transfer,Transfer,Family Transfer
+Family Transfer,Card payment. Move funds between accounts Paid by card.,Family Transfer | Card payment. Move funds between accounts Paid by card.,Transfer,Family Transfer
+Family Transfer,Transaction record. Bank account transfer Completed successfully.,Family Transfer | Transaction record. Bank account transfer Completed successfully.,Transfer,Family Transfer
+Family Transfer,Banking activity. Funds transfer Account transaction.,Family Transfer | Banking activity. Funds transfer Account transaction.,Transfer,Family Transfer
+Own Account Move,Card payment. Transfer between own accounts Completed successfully.,Own Account Move | Card payment. Transfer between own accounts Completed successfully.,Transfer,Own Account Move
+Own Account Move,Transaction record. Internal account transfer Account transaction.,Own Account Move | Transaction record. Internal account transfer Account transaction.,Transfer,Own Account Move
+Own Account Move,Banking activity. Move funds between accounts,Own Account Move | Banking activity. Move funds between accounts,Transfer,Own Account Move
+Own Account Move,Bank account transfer Paid by card.,Own Account Move | Bank account transfer Paid by card.,Transfer,Own Account Move
+Own Account Move,Card payment. Funds transfer Completed successfully.,Own Account Move | Card payment. Funds transfer Completed successfully.,Transfer,Own Account Move
+Own Account Move,Transaction record. Move money to own account Account transaction.,Own Account Move | Transaction record. Move money to own account Account transaction.,Transfer,Own Account Move
+Own Account Move,Banking activity. Savings account transfer,Own Account Move | Banking activity. Savings account transfer,Transfer,Own Account Move
+Own Account Move,Account to account transfer Paid by card.,Own Account Move | Account to account transfer Paid by card.,Transfer,Own Account Move
+Savings Deposit,Transaction record. Bank account transfer,Savings Deposit | Transaction record. Bank account transfer,Transfer,Savings Deposit
+Savings Deposit,Banking activity. Funds transfer Paid by card.,Savings Deposit | Banking activity. Funds transfer Paid by card.,Transfer,Savings Deposit
+Savings Deposit,Move money to own account Completed successfully.,Savings Deposit | Move money to own account Completed successfully.,Transfer,Savings Deposit
+Savings Deposit,Card payment. Savings account transfer Account transaction.,Savings Deposit | Card payment. Savings account transfer Account transaction.,Transfer,Savings Deposit
+Savings Deposit,Transaction record. Account to account transfer,Savings Deposit | Transaction record. Account to account transfer,Transfer,Savings Deposit
+Savings Deposit,Banking activity. Internal funds movement Paid by card.,Savings Deposit | Banking activity. Internal funds movement Paid by card.,Transfer,Savings Deposit
+Savings Deposit,Transfer to savings account Completed successfully.,Savings Deposit | Transfer to savings account Completed successfully.,Transfer,Savings Deposit
+Savings Deposit,Card payment. Transfer from main account Account transaction.,Savings Deposit | Card payment. Transfer from main account Account transaction.,Transfer,Savings Deposit
+Bank Transfer,Banking activity. Savings account transfer Completed successfully.,Bank Transfer | Banking activity. Savings account transfer Completed successfully.,Transfer,Bank Transfer
+Bank Transfer,Account to account transfer Account transaction.,Bank Transfer | Account to account transfer Account transaction.,Transfer,Bank Transfer
+Bank Transfer,Card payment. Internal funds movement,Bank Transfer | Card payment. Internal funds movement,Transfer,Bank Transfer
+Bank Transfer,Transaction record. Transfer to savings account Paid by card.,Bank Transfer | Transaction record. Transfer to savings account Paid by card.,Transfer,Bank Transfer
+Bank Transfer,Banking activity. Transfer from main account Completed successfully.,Bank Transfer | Banking activity. Transfer from main account Completed successfully.,Transfer,Bank Transfer
+Bank Transfer,Internal savings transfer Account transaction.,Bank Transfer | Internal savings transfer Account transaction.,Transfer,Bank Transfer
+Bank Transfer,Card payment. Transfer between own accounts,Bank Transfer | Card payment. Transfer between own accounts,Transfer,Bank Transfer
+Bank Transfer,Transaction record. Internal account transfer Paid by card.,Bank Transfer | Transaction record. Internal account transfer Paid by card.,Transfer,Bank Transfer
+Reserve Transfer,Transfer to savings account,Reserve Transfer | Transfer to savings account,Transfer,Reserve Transfer
+Reserve Transfer,Card payment. Transfer from main account Paid by card.,Reserve Transfer | Card payment. Transfer from main account Paid by card.,Transfer,Reserve Transfer
+Reserve Transfer,Transaction record. Internal savings transfer Completed successfully.,Reserve Transfer | Transaction record. Internal savings transfer Completed successfully.,Transfer,Reserve Transfer
+Reserve Transfer,Banking activity. Transfer between own accounts Account transaction.,Reserve Transfer | Banking activity. Transfer between own accounts Account transaction.,Transfer,Reserve Transfer
+Reserve Transfer,Internal account transfer,Reserve Transfer | Internal account transfer,Transfer,Reserve Transfer
+Reserve Transfer,Card payment. Move funds between accounts Paid by card.,Reserve Transfer | Card payment. Move funds between accounts Paid by card.,Transfer,Reserve Transfer
+Reserve Transfer,Transaction record. Bank account transfer Completed successfully.,Reserve Transfer | Transaction record. Bank account transfer Completed successfully.,Transfer,Reserve Transfer
+Reserve Transfer,Banking activity. Funds transfer Account transaction.,Reserve Transfer | Banking activity. Funds transfer Account transaction.,Transfer,Reserve Transfer
+Account Movement,Card payment. Transfer between own accounts Completed successfully.,Account Movement | Card payment. Transfer between own accounts Completed successfully.,Transfer,Account Movement
+Account Movement,Transaction record. Internal account transfer Account transaction.,Account Movement | Transaction record. Internal account transfer Account transaction.,Transfer,Account Movement
+Account Movement,Banking activity. Move funds between accounts,Account Movement | Banking activity. Move funds between accounts,Transfer,Account Movement
+Account Movement,Bank account transfer Paid by card.,Account Movement | Bank account transfer Paid by card.,Transfer,Account Movement
+Account Movement,Card payment. Funds transfer Completed successfully.,Account Movement | Card payment. Funds transfer Completed successfully.,Transfer,Account Movement
+Account Movement,Transaction record. Move money to own account Account transaction.,Account Movement | Transaction record. Move money to own account Account transaction.,Transfer,Account Movement
+Account Movement,Banking activity. Savings account transfer,Account Movement | Banking activity. Savings account transfer,Transfer,Account Movement
+Account Movement,Account to account transfer Paid by card.,Account Movement | Account to account transfer Paid by card.,Transfer,Account Movement
+Internal Funds,Transaction record. Bank account transfer,Internal Funds | Transaction record. Bank account transfer,Transfer,Internal Funds
+Internal Funds,Banking activity. Funds transfer Paid by card.,Internal Funds | Banking activity. Funds transfer Paid by card.,Transfer,Internal Funds
+Internal Funds,Move money to own account Completed successfully.,Internal Funds | Move money to own account Completed successfully.,Transfer,Internal Funds
+Internal Funds,Card payment. Savings account transfer Account transaction.,Internal Funds | Card payment. Savings account transfer Account transaction.,Transfer,Internal Funds
+Internal Funds,Transaction record. Account to account transfer,Internal Funds | Transaction record. Account to account transfer,Transfer,Internal Funds
+Internal Funds,Banking activity. Internal funds movement Paid by card.,Internal Funds | Banking activity. Internal funds movement Paid by card.,Transfer,Internal Funds
+Internal Funds,Transfer to savings account Completed successfully.,Internal Funds | Transfer to savings account Completed successfully.,Transfer,Internal Funds
+Internal Funds,Card payment. Transfer from main account Account transaction.,Internal Funds | Card payment. Transfer from main account Account transaction.,Transfer,Internal Funds
+Savings Movement,Banking activity. Savings account transfer Completed successfully.,Savings Movement | Banking activity. Savings account transfer Completed successfully.,Transfer,Savings Movement
+Savings Movement,Account to account transfer Account transaction.,Savings Movement | Account to account transfer Account transaction.,Transfer,Savings Movement
+Savings Movement,Card payment. Internal funds movement,Savings Movement | Card payment. Internal funds movement,Transfer,Savings Movement
+Savings Movement,Transaction record. Transfer to savings account Paid by card.,Savings Movement | Transaction record. Transfer to savings account Paid by card.,Transfer,Savings Movement
+Savings Movement,Banking activity. Transfer from main account Completed successfully.,Savings Movement | Banking activity. Transfer from main account Completed successfully.,Transfer,Savings Movement
+Savings Movement,Internal savings transfer Account transaction.,Savings Movement | Internal savings transfer Account transaction.,Transfer,Savings Movement
+Savings Movement,Card payment. Transfer between own accounts,Savings Movement | Card payment. Transfer between own accounts,Transfer,Savings Movement
+Savings Movement,Transaction record. Internal account transfer Paid by card.,Savings Movement | Transaction record. Internal account transfer Paid by card.,Transfer,Savings Movement

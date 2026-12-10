@@ -1,0 +1,52 @@
+{
+  "model_version": "category-1.1.0",
+  "model_type": "transaction_category_classification",
+  "algorithm": "Word TF-IDF + Character TF-IDF + LogisticRegression",
+  "trained_at": "2026-11-25T17:23:07.258478+00:00",
+  "dataset_path": "data/category_training.csv",
+  "challenge_dataset_path": "data/category_challenge.csv",
+  "dataset_sha256": "c9ecb1495078e4b1fb86fe90e9d309076dfb73a7b79c4ffde62fc2f71f1d4de9",
+  "challenge_sha256": "ab4381b99cd132c23bbeec556e58388f5c02993912b2b2d768d949c0768492e1",
+  "dataset_rows": 576,
+  "challenge_rows": 24,
+  "train_rows": 432,
+  "test_rows": 144,
+  "classes": [
+    "Food",
+    "Income",
+    "Shopping",
+    "Subscriptions",
+    "Transfer",
+    "Transport"
+  ],
+  "split_strategy": "Per-category grouped split by merchant",
+  "confidence_threshold": 0.55,
+  "feature_extraction": {
+    "word_tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true
+    },
+    "character_tfidf": {
+      "analyzer": "char_wb",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "min_df": 2,
+      "sublinear_tf": true
+    }
+  },
+  "classifier": {
+    "type": "LogisticRegression",
+    "C": 3.0,
+    "class_weight": "balanced",
+    "max_iter": 3000
+  },
+  "random_state": 42,
+  "scikit_learn_version": "1.9.1",
+  "pandas_version": "3.1.1"
+}

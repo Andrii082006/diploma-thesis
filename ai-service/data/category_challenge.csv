@@ -1,0 +1,25 @@
+merchant,description,text,category,merchant_group
+Local Supermarket,Weekly groceries and vegetables,Local Supermarket | Weekly groceries and vegetables,Food,Local Supermarket
+Riverside Grocery,Milk bread fruit and household groceries,Riverside Grocery | Milk bread fruit and household groceries,Food,Riverside Grocery
+Farm Produce Box,Fresh vegetables and food delivery,Farm Produce Box | Fresh vegetables and food delivery,Food,Farm Produce Box
+Breakfast Corner,Breakfast food and coffee purchase,Breakfast Corner | Breakfast food and coffee purchase,Food,Breakfast Corner
+City Cab,Taxi journey to the train station,City Cab | Taxi journey to the train station,Transport,City Cab
+Airport Shuttle,Shuttle ride to airport terminal,Airport Shuttle | Shuttle ride to airport terminal,Transport,Airport Shuttle
+Electric Scooter,Urban scooter transport ride,Electric Scooter | Urban scooter transport ride,Transport,Electric Scooter
+Highway Toll,Road toll charge for vehicle trip,Highway Toll | Road toll charge for vehicle trip,Transport,Highway Toll
+Gadget Outlet,Purchased charger and headphones,Gadget Outlet | Purchased charger and headphones,Shopping,Gadget Outlet
+Sneaker Boutique,New shoes and clothing purchase,Sneaker Boutique | New shoes and clothing purchase,Shopping,Sneaker Boutique
+DIY Warehouse,Home improvement tools and supplies,DIY Warehouse | Home improvement tools and supplies,Shopping,DIY Warehouse
+Toy Planet,Online retail order for toys,Toy Planet | Online retail order for toys,Shopping,Toy Planet
+Language Learning Pro,Monthly language learning plan renewal,Language Learning Pro | Monthly language learning plan renewal,Subscriptions,Language Learning Pro
+Movie Stream Plus,Recurring monthly streaming plan,Movie Stream Plus | Recurring monthly streaming plan,Subscriptions,Movie Stream Plus
+Password Manager Pro,Annual software subscription renewal,Password Manager Pro | Annual software subscription renewal,Subscriptions,Password Manager Pro
+Cloud Office Plan,Recurring productivity service membership,Cloud Office Plan | Recurring productivity service membership,Subscriptions,Cloud Office Plan
+Research Grant,University research grant payment received,Research Grant | University research grant payment received,Income,Research Grant
+Consulting Invoice,Client paid professional consulting invoice,Consulting Invoice | Client paid professional consulting invoice,Income,Consulting Invoice
+Employer Payroll XYZ,Monthly employer payroll salary,Employer Payroll XYZ | Monthly employer payroll salary,Income,Employer Payroll XYZ
+Student Stipend,Academic stipend income received,Student Stipend | Academic stipend income received,Income,Student Stipend
+Emergency Fund Move,Moved funds from checking to emergency savings,Emergency Fund Move | Moved funds from checking to emergency savings,Transfer,Emergency Fund Move
+Reserve Account Move,Internal transfer to reserve account,Reserve Account Move | Internal transfer to reserve account,Transfer,Reserve Account Move
+Own Account Transfer X,Money moved between my own accounts,Own Account Transfer X | Money moved between my own accounts,Transfer,Own Account Transfer X
+Savings Reallocation,Transferred funds into personal savings,Savings Reallocation | Transferred funds into personal savings,Transfer,Savings Reallocation

@@ -1,0 +1,40 @@
+{
+  "model_version": "forecast-1.0.0",
+  "dataset_type": "synthetic",
+  "random_seed": 42,
+  "training_days": 150,
+  "test_days": 30,
+  "selected_method": "ridge_regression",
+  "backtest_folds": 3,
+  "validation": {
+    "baseline_mae_minor": 45912.75555555555,
+    "ridge_mae_minor": 24010.46666666667,
+    "selected_mae_minor": 24010.46666666667
+  },
+  "test": {
+    "historical_mean": {
+      "income_mae_minor": 37333.333333333336,
+      "expense_mae_minor": 9476.6,
+      "cashflow_mae_minor": 46809.933333333334,
+      "actual_final_balance_minor": 2217528,
+      "predicted_final_balance_minor": 2454546,
+      "final_balance_error_minor": 237018
+    },
+    "ridge_regression": {
+      "income_mae_minor": 11652.2,
+      "expense_mae_minor": 3932.0,
+      "cashflow_mae_minor": 15584.2,
+      "actual_final_balance_minor": 2217528,
+      "predicted_final_balance_minor": 2237112,
+      "final_balance_error_minor": 19584
+    },
+    "selected_method": {
+      "income_mae_minor": 11652.2,
+      "expense_mae_minor": 3932.0,
+      "cashflow_mae_minor": 15584.2,
+      "actual_final_balance_minor": 2217528,
+      "predicted_final_balance_minor": 2237112,
+      "final_balance_error_minor": 19584
+    }
+  }
+}

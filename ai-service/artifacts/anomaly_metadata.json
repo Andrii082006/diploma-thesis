@@ -1,0 +1,81 @@
+{
+  "model_version": "anomaly-1.2.0",
+  "model_type": "transaction_anomaly_detection",
+  "algorithm": "Category-specific IsolationForest with category amount percentile hybrid scoring",
+  "trained_at": "2026-11-25T18:04:25.376861+00:00",
+  "training_rows": 2400,
+  "evaluation_rows": 780,
+  "challenge_rows": 12,
+  "categories": [
+    "Food",
+    "Income",
+    "Shopping",
+    "Subscriptions",
+    "Transfer",
+    "Transport"
+  ],
+  "models_count": 6,
+  "anomaly_score_definition": "Maximum of the category-specific IsolationForest abnormality percentile and the category-specific absolute amount percentile.",
+  "training_strategy": "One IsolationForest is trained for each category using only normal synthetic transactions. Amount percentiles are calculated from normal transactions within the same category.",
+  "threshold_selection": "A separate threshold is selected for each category on the labeled evaluation subset by maximizing F1. Ties prefer higher recall and then higher precision.",
+  "category_thresholds": {
+    "Food": 0.9700000000000004,
+    "Income": 0.9900000000000004,
+    "Shopping": 0.9900000000000004,
+    "Subscriptions": 0.9900000000000004,
+    "Transfer": 0.9900000000000004,
+    "Transport": 0.9900000000000004
+  },
+  "features": [
+    "amount_log",
+    "direction",
+    "hour_sin",
+    "hour_cos",
+    "is_weekend"
+  ],
+  "category_statistics": {
+    "Food": {
+      "median_amount_minor": 12933.5,
+      "p95_amount_minor": 23931.6,
+      "maximum_amount_minor": 24994.0,
+      "training_rows": 400.0
+    },
+    "Income": {
+      "median_amount_minor": 602086.0,
+      "p95_amount_minor": 1152584.45,
+      "maximum_amount_minor": 1199154.0,
+      "training_rows": 400.0
+    },
+    "Shopping": {
+      "median_amount_minor": 61847.0,
+      "p95_amount_minor": 112493.59999999998,
+      "maximum_amount_minor": 119886.0,
+      "training_rows": 400.0
+    },
+    "Subscriptions": {
+      "median_amount_minor": 10864.0,
+      "p95_amount_minor": 18655.199999999997,
+      "maximum_amount_minor": 19936.0,
+      "training_rows": 400.0
+    },
+    "Transfer": {
+      "median_amount_minor": 240464.5,
+      "p95_amount_minor": 471437.35,
+      "maximum_amount_minor": 499999.0,
+      "training_rows": 400.0
+    },
+    "Transport": {
+      "median_amount_minor": 15069.5,
+      "p95_amount_minor": 28431.849999999995,
+      "maximum_amount_minor": 29927.0,
+      "training_rows": 400.0
+    }
+  },
+  "training_sha256": "2e03eb4e6b0cf47acfa38e9d405ac50c3a4eb552ad2e2a051f5a02b6029f91c6",
+  "evaluation_sha256": "f1963018cc8ab4b59a0866309464d855138a219274cd2a2d86f7b0a1941ae269",
+  "challenge_sha256": "9820f522549c5188a72a5000258253d13ff31d1b526ba089a77395622f64d2c0",
+  "random_state": 42,
+  "scikit_learn_version": "1.9.1",
+  "pandas_version": "3.1.1",
+  "numpy_version": "2.5.4"
+}

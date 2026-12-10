@@ -1,0 +1,758 @@
+{
+  "currency": "PLN",
+  "as_of": "2025-05-30",
+  "current_balance_minor": 2023236,
+  "horizon_days": 30,
+  "history": [
+    {
+      "date": "2025-01-01",
+      "income_minor": 0,
+      "expense_minor": 184633
+    },
+    {
+      "date": "2025-01-02",
+      "income_minor": 0,
+      "expense_minor": 2761
+    },
+    {
+      "date": "2025-01-03",
+      "income_minor": 0,
+      "expense_minor": 3276
+    },
+    {
+      "date": "2025-01-04",
+      "income_minor": 0,
+      "expense_minor": 13557
+    },
+    {
+      "date": "2025-01-05",
+      "income_minor": 0,
+      "expense_minor": 4516
+    },
+    {
+      "date": "2025-01-06",
+      "income_minor": 0,
+      "expense_minor": 3011
+    },
+    {
+      "date": "2025-01-07",
+      "income_minor": 0,
+      "expense_minor": 5491
+    },
+    {
+      "date": "2025-01-08",
+      "income_minor": 0,
+      "expense_minor": 2860
+    },
+    {
+      "date": "2025-01-09",
+      "income_minor": 0,
+      "expense_minor": 3660
+    },
+    {
+      "date": "2025-01-10",
+      "income_minor": 0,
+      "expense_minor": 7116
+    },
+    {
+      "date": "2025-01-11",
+      "income_minor": 0,
+      "expense_minor": 14300
+    },
+    {
+      "date": "2025-01-12",
+      "income_minor": 0,
+      "expense_minor": 3569
+    },
+    {
+      "date": "2025-01-13",
+      "income_minor": 0,
+      "expense_minor": 4392
+    },
+    {
+      "date": "2025-01-14",
+      "income_minor": 0,
+      "expense_minor": 4401
+    },
+    {
+      "date": "2025-01-15",
+      "income_minor": 0,
+      "expense_minor": 5497
+    },
+    {
+      "date": "2025-01-16",
+      "income_minor": 0,
+      "expense_minor": 5330
+    },
+    {
+      "date": "2025-01-17",
+      "income_minor": 0,
+      "expense_minor": 3843
+    },
+    {
+      "date": "2025-01-18",
+      "income_minor": 0,
+      "expense_minor": 18166
+    },
+    {
+      "date": "2025-01-19",
+      "income_minor": 0,
+      "expense_minor": 2639
+    },
+    {
+      "date": "2025-01-20",
+      "income_minor": 0,
+      "expense_minor": 5221
+    },
+    {
+      "date": "2025-01-21",
+      "income_minor": 0,
+      "expense_minor": 5171
+    },
+    {
+      "date": "2025-01-22",
+      "income_minor": 0,
+      "expense_minor": 5191
+    },
+    {
+      "date": "2025-01-23",
+      "income_minor": 0,
+      "expense_minor": 3577
+    },
+    {
+      "date": "2025-01-24",
+      "income_minor": 0,
+      "expense_minor": 2756
+    },
+    {
+      "date": "2025-01-25",
+      "income_minor": 560000,
+      "expense_minor": 17384
+    },
+    {
+      "date": "2025-01-26",
+      "income_minor": 0,
+      "expense_minor": 1918
+    },
+    {
+      "date": "2025-01-27",
+      "income_minor": 0,
+      "expense_minor": 2668
+    },
+    {
+      "date": "2025-01-28",
+      "income_minor": 0,
+      "expense_minor": 2663
+    },
+    {
+      "date": "2025-01-29",
+      "income_minor": 0,
+      "expense_minor": 5723
+    },
+    {
+      "date": "2025-01-30",
+      "income_minor": 0,
+      "expense_minor": 4642
+    },
+    {
+      "date": "2025-01-31",
+      "income_minor": 0,
+      "expense_minor": 5249
+    },
+    {
+      "date": "2025-02-01",
+      "income_minor": 0,
+      "expense_minor": 198251
+    },
+    {
+      "date": "2025-02-02",
+      "income_minor": 0,
+      "expense_minor": 3696
+    },
+    {
+      "date": "2025-02-03",
+      "income_minor": 0,
+      "expense_minor": 2798
+    },
+    {
+      "date": "2025-02-04",
+      "income_minor": 0,
+      "expense_minor": 2787
+    },
+    {
+      "date": "2025-02-05",
+      "income_minor": 0,
+      "expense_minor": 3743
+    },
+    {
+      "date": "2025-02-06",
+      "income_minor": 0,
+      "expense_minor": 4803
+    },
+    {
+      "date": "2025-02-07",
+      "income_minor": 0,
+      "expense_minor": 4460
+    },
+    {
+      "date": "2025-02-08",
+      "income_minor": 0,
+      "expense_minor": 14954
+    },
+    {
+      "date": "2025-02-09",
+      "income_minor": 0,
+      "expense_minor": 1687
+    },
+    {
+      "date": "2025-02-10",
+      "income_minor": 0,
+      "expense_minor": 9840
+    },
+    {
+      "date": "2025-02-11",
+      "income_minor": 0,
+      "expense_minor": 5362
+    },
+    {
+      "date": "2025-02-12",
+      "income_minor": 0,
+      "expense_minor": 2464
+    },
+    {
+      "date": "2025-02-13",
+      "income_minor": 0,
+      "expense_minor": 2702
+    },
+    {
+      "date": "2025-02-14",
+      "income_minor": 0,
+      "expense_minor": 3502
+    },
+    {
+      "date": "2025-02-15",
+      "income_minor": 0,
+      "expense_minor": 20936
+    },
+    {
+      "date": "2025-02-16",
+      "income_minor": 0,
+      "expense_minor": 2994
+    },
+    {
+      "date": "2025-02-17",
+      "income_minor": 0,
+      "expense_minor": 2945
+    },
+    {
+      "date": "2025-02-18",
+      "income_minor": 0,
+      "expense_minor": 3569
+    },
+    {
+      "date": "2025-02-19",
+      "income_minor": 0,
+      "expense_minor": 4918
+    },
+    {
+      "date": "2025-02-20",
+      "income_minor": 0,
+      "expense_minor": 5473
+    },
+    {
+      "date": "2025-02-21",
+      "income_minor": 0,
+      "expense_minor": 4627
+    },
+    {
+      "date": "2025-02-22",
+      "income_minor": 0,
+      "expense_minor": 19196
+    },
+    {
+      "date": "2025-02-23",
+      "income_minor": 0,
+      "expense_minor": 2200
+    },
+    {
+      "date": "2025-02-24",
+      "income_minor": 0,
+      "expense_minor": 4833
+    },
+    {
+      "date": "2025-02-25",
+      "income_minor": 560000,
+      "expense_minor": 3069
+    },
+    {
+      "date": "2025-02-26",
+      "income_minor": 0,
+      "expense_minor": 4181
+    },
+    {
+      "date": "2025-02-27",
+      "income_minor": 0,
+      "expense_minor": 3660
+    },
+    {
+      "date": "2025-02-28",
+      "income_minor": 0,
+      "expense_minor": 5288
+    },
+    {
+      "date": "2025-03-01",
+      "income_minor": 0,
+      "expense_minor": 198007
+    },
+    {
+      "date": "2025-03-02",
+      "income_minor": 0,
+      "expense_minor": 2828
+    },
+    {
+      "date": "2025-03-03",
+      "income_minor": 0,
+      "expense_minor": 6138
+    },
+    {
+      "date": "2025-03-04",
+      "income_minor": 0,
+      "expense_minor": 5135
+    },
+    {
+      "date": "2025-03-05",
+      "income_minor": 0,
+      "expense_minor": 2870
+    },
+    {
+      "date": "2025-03-06",
+      "income_minor": 0,
+      "expense_minor": 5520
+    },
+    {
+      "date": "2025-03-07",
+      "income_minor": 0,
+      "expense_minor": 3817
+    },
+    {
+      "date": "2025-03-08",
+      "income_minor": 0,
+      "expense_minor": 13499
+    },
+    {
+      "date": "2025-03-09",
+      "income_minor": 0,
+      "expense_minor": 3823
+    },
+    {
+      "date": "2025-03-10",
+      "income_minor": 0,
+      "expense_minor": 10161
+    },
+    {
+      "date": "2025-03-11",
+      "income_minor": 0,
+      "expense_minor": 3441
+    },
+    {
+      "date": "2025-03-12",
+      "income_minor": 0,
+      "expense_minor": 4349
+    },
+    {
+      "date": "2025-03-13",
+      "income_minor": 0,
+      "expense_minor": 5002
+    },
+    {
+      "date": "2025-03-14",
+      "income_minor": 0,
+      "expense_minor": 2756
+    },
+    {
+      "date": "2025-03-15",
+      "income_minor": 0,
+      "expense_minor": 14091
+    },
+    {
+      "date": "2025-03-16",
+      "income_minor": 0,
+      "expense_minor": 4551
+    },
+    {
+      "date": "2025-03-17",
+      "income_minor": 0,
+      "expense_minor": 4750
+    },
+    {
+      "date": "2025-03-18",
+      "income_minor": 0,
+      "expense_minor": 3740
+    },
+    {
+      "date": "2025-03-19",
+      "income_minor": 0,
+      "expense_minor": 4732
+    },
+    {
+      "date": "2025-03-20",
+      "income_minor": 0,
+      "expense_minor": 4698
+    },
+    {
+      "date": "2025-03-21",
+      "income_minor": 0,
+      "expense_minor": 3606
+    },
+    {
+      "date": "2025-03-22",
+      "income_minor": 0,
+      "expense_minor": 16240
+    },
+    {
+      "date": "2025-03-23",
+      "income_minor": 0,
+      "expense_minor": 3521
+    },
+    {
+      "date": "2025-03-24",
+      "income_minor": 0,
+      "expense_minor": 3045
+    },
+    {
+      "date": "2025-03-25",
+      "income_minor": 560000,
+      "expense_minor": 2204
+    },
+    {
+      "date": "2025-03-26",
+      "income_minor": 0,
+      "expense_minor": 3168
+    },
+    {
+      "date": "2025-03-27",
+      "income_minor": 0,
+      "expense_minor": 3251
+    },
+    {
+      "date": "2025-03-28",
+      "income_minor": 0,
+      "expense_minor": 4239
+    },
+    {
+      "date": "2025-03-29",
+      "income_minor": 0,
+      "expense_minor": 14912
+    },
+    {
+      "date": "2025-03-30",
+      "income_minor": 0,
+      "expense_minor": 3063
+    },
+    {
+      "date": "2025-03-31",
+      "income_minor": 0,
+      "expense_minor": 4819
+    },
+    {
+      "date": "2025-04-01",
+      "income_minor": 0,
+      "expense_minor": 184324
+    },
+    {
+      "date": "2025-04-02",
+      "income_minor": 0,
+      "expense_minor": 4177
+    },
+    {
+      "date": "2025-04-03",
+      "income_minor": 0,
+      "expense_minor": 5424
+    },
+    {
+      "date": "2025-04-04",
+      "income_minor": 0,
+      "expense_minor": 3067
+    },
+    {
+      "date": "2025-04-05",
+      "income_minor": 0,
+      "expense_minor": 19850
+    },
+    {
+      "date": "2025-04-06",
+      "income_minor": 0,
+      "expense_minor": 2592
+    },
+    {
+      "date": "2025-04-07",
+      "income_minor": 0,
+      "expense_minor": 5704
+    },
+    {
+      "date": "2025-04-08",
+      "income_minor": 0,
+      "expense_minor": 3407
+    },
+    {
+      "date": "2025-04-09",
+      "income_minor": 0,
+      "expense_minor": 3547
+    },
+    {
+      "date": "2025-04-10",
+      "income_minor": 0,
+      "expense_minor": 8010
+    },
+    {
+      "date": "2025-04-11",
+      "income_minor": 0,
+      "expense_minor": 2652
+    },
+    {
+      "date": "2025-04-12",
+      "income_minor": 0,
+      "expense_minor": 16604
+    },
+    {
+      "date": "2025-04-13",
+      "income_minor": 0,
+      "expense_minor": 3550
+    },
+    {
+      "date": "2025-04-14",
+      "income_minor": 0,
+      "expense_minor": 5202
+    },
+    {
+      "date": "2025-04-15",
+      "income_minor": 0,
+      "expense_minor": 4087
+    },
+    {
+      "date": "2025-04-16",
+      "income_minor": 0,
+      "expense_minor": 4766
+    },
+    {
+      "date": "2025-04-17",
+      "income_minor": 0,
+      "expense_minor": 6001
+    },
+    {
+      "date": "2025-04-18",
+      "income_minor": 0,
+      "expense_minor": 4602
+    },
+    {
+      "date": "2025-04-19",
+      "income_minor": 0,
+      "expense_minor": 13566
+    },
+    {
+      "date": "2025-04-20",
+      "income_minor": 0,
+      "expense_minor": 3031
+    },
+    {
+      "date": "2025-04-21",
+      "income_minor": 0,
+      "expense_minor": 5188
+    },
+    {
+      "date": "2025-04-22",
+      "income_minor": 0,
+      "expense_minor": 4906
+    },
+    {
+      "date": "2025-04-23",
+      "income_minor": 0,
+      "expense_minor": 4072
+    },
+    {
+      "date": "2025-04-24",
+      "income_minor": 0,
+      "expense_minor": 4684
+    },
+    {
+      "date": "2025-04-25",
+      "income_minor": 560000,
+      "expense_minor": 3920
+    },
+    {
+      "date": "2025-04-26",
+      "income_minor": 0,
+      "expense_minor": 19569
+    },
+    {
+      "date": "2025-04-27",
+      "income_minor": 0,
+      "expense_minor": 2986
+    },
+    {
+      "date": "2025-04-28",
+      "income_minor": 0,
+      "expense_minor": 5620
+    },
+    {
+      "date": "2025-04-29",
+      "income_minor": 0,
+      "expense_minor": 2939
+    },
+    {
+      "date": "2025-04-30",
+      "income_minor": 0,
+      "expense_minor": 3466
+    },
+    {
+      "date": "2025-05-01",
+      "income_minor": 0,
+      "expense_minor": 182309
+    },
+    {
+      "date": "2025-05-02",
+      "income_minor": 0,
+      "expense_minor": 5394
+    },
+    {
+      "date": "2025-05-03",
+      "income_minor": 0,
+      "expense_minor": 15408
+    },
+    {
+      "date": "2025-05-04",
+      "income_minor": 0,
+      "expense_minor": 4615
+    },
+    {
+      "date": "2025-05-05",
+      "income_minor": 0,
+      "expense_minor": 4865
+    },
+    {
+      "date": "2025-05-06",
+      "income_minor": 0,
+      "expense_minor": 2546
+    },
+    {
+      "date": "2025-05-07",
+      "income_minor": 0,
+      "expense_minor": 5088
+    },
+    {
+      "date": "2025-05-08",
+      "income_minor": 0,
+      "expense_minor": 4320
+    },
+    {
+      "date": "2025-05-09",
+      "income_minor": 0,
+      "expense_minor": 3525
+    },
+    {
+      "date": "2025-05-10",
+      "income_minor": 0,
+      "expense_minor": 22449
+    },
+    {
+      "date": "2025-05-11",
+      "income_minor": 0,
+      "expense_minor": 2367
+    },
+    {
+      "date": "2025-05-12",
+      "income_minor": 0,
+      "expense_minor": 4881
+    },
+    {
+      "date": "2025-05-13",
+      "income_minor": 0,
+      "expense_minor": 5595
+    },
+    {
+      "date": "2025-05-14",
+      "income_minor": 0,
+      "expense_minor": 3453
+    },
+    {
+      "date": "2025-05-15",
+      "income_minor": 0,
+      "expense_minor": 3584
+    },
+    {
+      "date": "2025-05-16",
+      "income_minor": 0,
+      "expense_minor": 5316
+    },
+    {
+      "date": "2025-05-17",
+      "income_minor": 0,
+      "expense_minor": 16617
+    },
+    {
+      "date": "2025-05-18",
+      "income_minor": 0,
+      "expense_minor": 3619
+    },
+    {
+      "date": "2025-05-19",
+      "income_minor": 0,
+      "expense_minor": 3872
+    },
+    {
+      "date": "2025-05-20",
+      "income_minor": 0,
+      "expense_minor": 3145
+    },
+    {
+      "date": "2025-05-21",
+      "income_minor": 0,
+      "expense_minor": 2508
+    },
+    {
+      "date": "2025-05-22",
+      "income_minor": 0,
+      "expense_minor": 2588
+    },
+    {
+      "date": "2025-05-23",
+      "income_minor": 0,
+      "expense_minor": 4403
+    },
+    {
+      "date": "2025-05-24",
+      "income_minor": 0,
+      "expense_minor": 15714
+    },
+    {
+      "date": "2025-05-25",
+      "income_minor": 560000,
+      "expense_minor": 1529
+    },
+    {
+      "date": "2025-05-26",
+      "income_minor": 0,
+      "expense_minor": 2914
+    },
+    {
+      "date": "2025-05-27",
+      "income_minor": 0,
+      "expense_minor": 4544
+    },
+    {
+      "date": "2025-05-28",
+      "income_minor": 0,
+      "expense_minor": 2906
+    },
+    {
+      "date": "2025-05-29",
+      "income_minor": 0,
+      "expense_minor": 2366
+    },
+    {
+      "date": "2025-05-30",
+      "income_minor": 0,
+      "expense_minor": 2716
+    }
+  ]
+}

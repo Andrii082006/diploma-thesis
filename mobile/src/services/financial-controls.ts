@@ -1,0 +1,13 @@
+import { authenticatedRequest } from './api';
+export type FinancialAlert = { id: string; fingerprint: string; severity: 'high'|'medium'; title: string; message: string; source: string; acknowledged: boolean };
+export type AlertReport = { account_id: string; generated_at: string; alerts: FinancialAlert[]; checks: Record<string,string>; disclaimer: string };
+export const CATEGORIES = ['Food','Transport','Shopping','Subscriptions','Income','Transfer','Uncategorized'] as const;
+export type Category = typeof CATEGORIES[number];
+export type CorrectionRow = {id:string; merchant:string; booked_at:string; amount_minor:number; category:string; original_category:string; correction_revision:number; risk_level:string};
+export type CorrectionList = {account_id:string; transactions:CorrectionRow[]};
+const alertsPath = (a:string) => `/api/v1/ml/assistant/alerts/${encodeURIComponent(a)}`;
+const correctionsPath = (a:string) => `/api/v1/ml/assistant/category-corrections/${encodeURIComponent(a)}`;
+export const getFinancialAlerts = (a:string) => authenticatedRequest<AlertReport>(alertsPath(a));
+export const acknowledgeFinancialAlert = (a:string, alert:FinancialAlert) => authenticatedRequest<FinancialAlert>(alertsPath(a), {method:'POST',body:{alert_id:alert.id,fingerprint:alert.fingerprint,acknowledged:!alert.acknowledged}});
+export const getCategoryCorrections = (a:string) => authenticatedRequest<CorrectionList>(correctionsPath(a));
+export const updateTransactionCategory = (a:string, row:CorrectionRow, category:Category) => authenticatedRequest<CorrectionRow>(`${correctionsPath(a)}/${encodeURIComponent(row.id)}`,{method:'POST',body:{category,expected_revision:row.correction_revision}});

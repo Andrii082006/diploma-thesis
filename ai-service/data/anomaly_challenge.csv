@@ -1,0 +1,13 @@
+amount_minor,category,hour,weekday,is_weekend,label
+-7250,Food,18,2,0,0
+-1250,Transport,9,1,0,0
+-4999,Subscriptions,3,0,0,0
+560000,Income,10,4,0,0
+-850000,Food,2,2,0,1
+-950000,Shopping,3,6,1,1
+-3000000,Transfer,1,5,1,1
+-250000,Subscriptions,2,3,0,1
+-480,Transport,8,0,0,0
+-129900,Shopping,19,4,0,0
+100000,Transfer,15,2,0,0
+5000000,Income,2,6,1,1

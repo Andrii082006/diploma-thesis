@@ -1,0 +1,200 @@
+{
+  "model_version": "anomaly-1.2.0",
+  "architecture": "category-specific-hybrid",
+  "per_category": {
+    "Food": {
+      "samples": 130,
+      "normal_samples": 100,
+      "anomaly_samples": 30,
+      "accuracy": 0.9538461538461539,
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "roc_auc": 0.977,
+      "confusion_matrix": [
+        [
+          97,
+          3
+        ],
+        [
+          3,
+          27
+        ]
+      ],
+      "mean_normal_score": 0.7162250000000001,
+      "mean_anomaly_score": 0.99,
+      "threshold": 0.9700000000000004,
+      "mean_isolation_score": 0.5869423076923077,
+      "mean_amount_score": 0.607596153846154
+    },
+    "Income": {
+      "samples": 130,
+      "normal_samples": 100,
+      "anomaly_samples": 30,
+      "accuracy": 0.9076923076923077,
+      "precision": 0.95,
+      "recall": 0.6333333333333333,
+      "f1": 0.76,
+      "roc_auc": 0.8681666666666666,
+      "confusion_matrix": [
+        [
+          99,
+          1
+        ],
+        [
+          11,
+          19
+        ]
+      ],
+      "mean_normal_score": 0.7462000000000001,
+      "mean_anomaly_score": 0.9370833333333333,
+      "threshold": 0.9900000000000004,
+      "mean_isolation_score": 0.6040384615384616,
+      "mean_amount_score": 0.5994807692307693
+    },
+    "Shopping": {
+      "samples": 130,
+      "normal_samples": 100,
+      "anomaly_samples": 30,
+      "accuracy": 0.8923076923076924,
+      "precision": 0.9,
+      "recall": 0.6,
+      "f1": 0.72,
+      "roc_auc": 0.8738333333333334,
+      "confusion_matrix": [
+        [
+          98,
+          2
+        ],
+        [
+          12,
+          18
+        ]
+      ],
+      "mean_normal_score": 0.7255000000000001,
+      "mean_anomaly_score": 0.9408333333333333,
+      "threshold": 0.9900000000000004,
+      "mean_isolation_score": 0.6471923076923076,
+      "mean_amount_score": 0.5555961538461538
+    },
+    "Subscriptions": {
+      "samples": 130,
+      "normal_samples": 100,
+      "anomaly_samples": 30,
+      "accuracy": 0.9076923076923077,
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1": 0.7777777777777778,
+      "roc_auc": 0.8588333333333333,
+      "confusion_matrix": [
+        [
+          97,
+          3
+        ],
+        [
+          9,
+          21
+        ]
+      ],
+      "mean_normal_score": 0.73175,
+      "mean_anomaly_score": 0.9288333333333334,
+      "threshold": 0.9900000000000004,
+      "mean_isolation_score": 0.6251730769230769,
+      "mean_amount_score": 0.5816538461538462
+    },
+    "Transfer": {
+      "samples": 130,
+      "normal_samples": 100,
+      "anomaly_samples": 30,
+      "accuracy": 0.9230769230769231,
+      "precision": 0.9166666666666666,
+      "recall": 0.7333333333333333,
+      "f1": 0.8148148148148148,
+      "roc_auc": 0.8486666666666666,
+      "confusion_matrix": [
+        [
+          98,
+          2
+        ],
+        [
+          8,
+          22
+        ]
+      ],
+      "mean_normal_score": 0.7436749999999998,
+      "mean_anomaly_score": 0.9229166666666667,
+      "threshold": 0.9900000000000004,
+      "mean_isolation_score": 0.6353653846153846,
+      "mean_amount_score": 0.6119807692307693
+    },
+    "Transport": {
+      "samples": 130,
+      "normal_samples": 100,
+      "anomaly_samples": 30,
+      "accuracy": 0.8769230769230769,
+      "precision": 0.7692307692307693,
+      "recall": 0.6666666666666666,
+      "f1": 0.7142857142857143,
+      "roc_auc": 0.8951666666666668,
+      "confusion_matrix": [
+        [
+          94,
+          6
+        ],
+        [
+          10,
+          20
+        ]
+      ],
+      "mean_normal_score": 0.735925,
+      "mean_anomaly_score": 0.9551666666666667,
+      "threshold": 0.9900000000000004,
+      "mean_isolation_score": 0.6120384615384615,
+      "mean_amount_score": 0.5927307692307693
+    }
+  },
+  "evaluation": {
+    "samples": 780,
+    "normal_samples": 600,
+    "anomaly_samples": 180,
+    "accuracy": 0.9102564102564102,
+    "precision": 0.8819444444444444,
+    "recall": 0.7055555555555556,
+    "f1": 0.7839506172839507,
+    "roc_auc": 0.8850324074074074,
+    "confusion_matrix": [
+      [
+        583,
+        17
+      ],
+      [
+        53,
+        127
+      ]
+    ],
+    "mean_normal_score": 0.7332125,
+    "mean_anomaly_score": 0.9458055555555556
+  },
+  "challenge": {
+    "samples": 12,
+    "normal_samples": 7,
+    "anomaly_samples": 5,
+    "accuracy": 0.8333333333333334,
+    "precision": 0.7142857142857143,
+    "recall": 1.0,
+    "f1": 0.8333333333333334,
+    "roc_auc": 0.9285714285714286,
+    "confusion_matrix": [
+      [
+        5,
+        2
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "mean_normal_score": 0.7382142857142858,
+    "mean_anomaly_score": 1.0
+  }
+}
